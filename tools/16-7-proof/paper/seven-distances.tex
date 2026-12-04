@@ -490,6 +490,43 @@ $h\le13$, and $m\le h$ by Lemma~\ref{lem:diam}(1).
 \end{proof}
 
 \subsection{Thirteen points with a cyclic diameter graph}
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=2.1]
+\def\P#1{({90+360*(#1)/13}:1)}
+\def\L#1{({90+360*(#1)/13}:1.17)}
+\begin{scope}
+  \foreach \k in {0,...,12} \draw[gray!45,line width=0.4pt] \P{\k} -- \P{\k+6};
+  \fill[linkblue!12] \P{0} -- \P{6} -- \P{7} -- cycle;
+  \draw[line width=0.9pt] \P{0} -- \P{7};
+  \draw[line width=0.9pt,-{latex}] \P{0} -- \P{6};
+  \draw[line width=0.9pt] \P{6} -- \P{7};
+  \draw[black!60,line width=0.5pt] \foreach \k in {0,...,12} {\P{\k} -- \P{\k+1}};
+  \foreach \k in {0,...,12} {\fill \P{\k} circle (0.9pt); \node[font=\scriptsize] at \L{\k} {$p_{\k}$};}
+  \draw[line width=0.5pt] ([shift={(-83.077:0.42)}]0,1) arc[start angle=-83.077, end angle=-96.923, radius=0.42];
+  \draw[line width=0.4pt] (0.02,0.63) -- (0.17,0.56);
+  \node[font=\scriptsize,anchor=west,inner sep=1pt] at (0.17,0.56) {$\gamma_0$};
+  \node[font=\scriptsize,fill=white,inner sep=1pt] at (-0.2,-0.22) {$w_0$};
+  \node[font=\small] at (0,-1.38) {(a)};
+\end{scope}
+\begin{scope}[xshift=2.9cm]
+  \draw[black!60,line width=0.5pt] \foreach \k in {0,...,12} {\P{\k} -- \P{\k+1}};
+  \foreach \k/\c in {1/25,2/40,3/55,4/70,5/85,6/100} {
+    \draw[draw=linkblue!\c,line width=0.9pt] \P{0} -- \P{\k};
+    \draw[draw=linkblue!\c,line width=0.9pt] \P{0} -- \P{13-\k};
+  }
+  \foreach \k in {0,...,12} {\fill \P{\k} circle (0.9pt); \node[font=\scriptsize] at \L{\k} {$p_{\k}$};}
+  \node[font=\small] at (0,-1.38) {(b)};
+\end{scope}
+\end{tikzpicture}
+\caption{The setting of Lemma~\ref{lem:C13}, drawn for the regular $13$-gon. (a) The diameters join each
+$p_y$ to $p_{y+6}$ and $p_{y+7}$ and form a star; the shaded isosceles triangle $p_0p_6p_7$ has legs of
+length $1$, apex angle $\gamma_0$ and base the side $p_6p_7$, and $w_0=p_6-p_0$. (b) The chords from $p_0$
+of steps $1,\dots,6$ in each direction (darker for larger step); their lengths increase with the step
+(Step~2), up to the diameters of step $6$.}
+\label{fig:C13}
+\end{figure}
+
 \begin{lemma}\label{lem:C13}
 Let $Y$ be a set of thirteen points in the plane that determines at most seven distances and whose
 diameter graph is a cycle through all thirteen points. Then $Y$ is the vertex set of a regular $13$-gon.
