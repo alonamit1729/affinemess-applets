@@ -492,7 +492,7 @@ $h\le13$, and $m\le h$ by Lemma~\ref{lem:diam}(1).
 \subsection{Thirteen points with a cyclic diameter graph}
 \begin{figure}[t]
 \centering
-\begin{tikzpicture}[scale=2.1]
+\begin{tikzpicture}[scale=1.6]
 \def\P#1{({90+360*(#1)/13}:1)}
 \def\L#1{({90+360*(#1)/13}:1.17)}
 \begin{scope}
@@ -509,7 +509,7 @@ $h\le13$, and $m\le h$ by Lemma~\ref{lem:diam}(1).
   \node[font=\scriptsize,fill=white,inner sep=1pt] at (-0.2,-0.22) {$w_0$};
   \node[font=\small] at (0,-1.38) {(a)};
 \end{scope}
-\begin{scope}[xshift=2.9cm]
+\begin{scope}[xshift=2.75cm]
   \draw[black!60,line width=0.5pt] \foreach \k in {0,...,12} {\P{\k} -- \P{\k+1}};
   \foreach \k/\c in {1/25,2/40,3/55,4/70,5/85,6/100} {
     \draw[draw=linkblue!\c,line width=0.9pt] \P{0} -- \P{\k};
@@ -518,12 +518,38 @@ $h\le13$, and $m\le h$ by Lemma~\ref{lem:diam}(1).
   \foreach \k in {0,...,12} {\fill \P{\k} circle (0.9pt); \node[font=\scriptsize] at \L{\k} {$p_{\k}$};}
   \node[font=\small] at (0,-1.38) {(b)};
 \end{scope}
+\begin{scope}[xshift=5.5cm]
+  \draw[black!35,line width=0.4pt] \foreach \k in {0,...,12} {\P{\k} -- \P{\k+1}};
+  \foreach \k in {0,...,12} \draw[gray!30,line width=0.4pt] \P{\k} -- \P{\k+6};
+  \draw[draw=linkblue!40,line width=0.9pt] \P{6} -- \P{0};
+  \draw[draw=linkblue!40,line width=0.9pt,-{latex}] \P{6} -- (-0.1077,0.1131);
+  \draw[draw=linkblue!55,line width=0.9pt] \P{0} -- \P{7};
+  \draw[draw=linkblue!55,line width=0.9pt,-{latex}] \P{0} -- (0.1316,-0.0840);
+  \draw[draw=linkblue!70,line width=0.9pt] \P{7} -- \P{1};
+  \draw[draw=linkblue!70,line width=0.9pt,-{latex}] \P{7} -- (-0.1479,0.0501);
+  \draw[draw=linkblue!85,line width=0.9pt] \P{1} -- \P{8};
+  \draw[draw=linkblue!85,line width=0.9pt,-{latex}] \P{1} -- (0.1556,-0.0132);
+  \draw[draw=linkblue!100,line width=0.9pt] \P{8} -- \P{2};
+  \draw[draw=linkblue!100,line width=0.9pt,-{latex}] \P{8} -- (-0.1542,-0.0244);
+  \draw[line width=0.5pt] ([shift={(-96.92:0.3)}]0.0000,1.0000) arc[start angle=-96.92, end angle=-83.08, radius=0.3];
+  \node[font=\scriptsize,fill=white,inner sep=0.3pt] at (0.0000,0.5300) {$\gamma_{0}$};
+  \draw[line width=0.5pt] ([shift={(96.92:0.3)}]0.2393,-0.9709) arc[start angle=96.92, end angle=110.77, radius=0.3];
+  \node[font=\scriptsize,fill=white,inner sep=0.3pt] at (0.1268,-0.5146) {$\gamma_{7}$};
+  \draw[line width=0.5pt] ([shift={(-69.23:0.3)}]-0.4647,0.8855) arc[start angle=-69.23, end angle=-55.38, radius=0.3];
+  \node[font=\scriptsize,fill=white,inner sep=0.3pt] at (-0.2463,0.4693) {$\gamma_{1}$};
+  \draw[line width=0.5pt] ([shift={(124.62:0.3)}]0.6631,-0.7485) arc[start angle=124.62, end angle=138.46, radius=0.3];
+  \node[font=\scriptsize,fill=white,inner sep=0.3pt] at (0.3515,-0.3967) {$\gamma_{8}$};
+  \foreach \k in {0,...,12} {\fill \P{\k} circle (0.9pt); \node[font=\scriptsize] at \L{\k} {$p_{\k}$};}
+  \node[font=\small] at (0,-1.38) {(c)};
+\end{scope}
 \end{tikzpicture}
 \caption{The setting of Lemma~\ref{lem:C13}, drawn for the regular $13$-gon. (a) The diameters join each
 $p_y$ to $p_{y+6}$ and $p_{y+7}$ and form a star; the shaded isosceles triangle $p_0p_6p_7$ has legs of
 length $1$, apex angle $\gamma_0$ and base the side $p_6p_7$, and $w_0=p_6-p_0$. (b) The chords from $p_0$
 of steps $1,\dots,6$ in each direction (darker for larger step); their lengths increase with the step
-(Step~2), up to the diameters of step $6$.}
+(Step~2), up to the diameters of step $6$. (c) Walking along the cycle of diameters $p_6\to p_0\to p_7\to p_1\to p_8\to\cdots$, one meets the apex angles
+in the order $\gamma_0,\gamma_7,\gamma_1,\gamma_8,\dots$: this is the cyclic sequence of Step~4, in which $\gamma_y$
+is followed by $\gamma_{y+7}$.}
 \label{fig:C13}
 \end{figure}
 
