@@ -119,12 +119,14 @@ $g(6)=13$ and of the classifications of the maximum sets in \cite{Sh,W,SO}.
 \centering
 \begin{tikzpicture}[scale=0.62]
 \def\pts#1{\foreach \a/\b in {#1} {\fill (\a+0.5*\b, 0.8660254*\b) circle (3.2pt);}}
+\def\unit#1{\foreach \a/\b/\c/\d in {#1} {\draw[line width=0.9pt,black!70] (\a+0.5*\b, 0.8660254*\b) -- (\c+0.5*\d, 0.8660254*\d);}}
 \def\extra#1{\foreach \a/\b in {#1} {\filldraw[fill=white,line width=1pt] (\a+0.5*\b, 0.8660254*\b) circle (3.8pt);}}
 \begin{scope}
   \foreach \a in {-3,...,3} \foreach \b in {-3,...,3} {
     \pgfmathsetmacro{\x}{\a+0.5*\b}\pgfmathsetmacro{\y}{0.8660254*\b}
     \pgfmathparse{abs(\x)<3.3 && abs(\y)<2.7 ? 1 : 0}
     \ifnum\pgfmathresult=1 \fill[gray!45] (\x,\y) circle (1pt);\fi}
+  \unit{0/0/1/0,0/0/0/1,0/0/-1/1,0/0/-1/0,0/0/0/-1,0/0/1/-1,1/0/0/1,1/0/1/-1,1/0/1/1,1/0/2/-1,0/1/-1/1,0/1/1/1,0/1/-1/2,-1/1/-1/0,-1/1/-1/2,-1/1/-2/1,-1/1/-2/2,-1/0/0/-1,-1/0/-2/1,-1/0/-1/-1,-1/0/-2/0,0/-1/1/-1,0/-1/-1/-1,0/-1/1/-2,0/-1/0/-2,1/-1/1/-2,1/-1/2/-1,-1/2/-2/2,-2/1/-2/0,-2/1/-2/2,-1/-1/-2/0,-1/-1/0/-2,1/-2/0/-2}
   \pts{0/0,1/0,0/1,-1/1,-1/0,0/-1,1/-1,1/1,-1/2,-2/1,-1/-1,1/-2,2/-1}
   \extra{-2/0,-2/2,0/-2}
   \node at (0,-2.6) {$E_1$};
@@ -134,13 +136,15 @@ $g(6)=13$ and of the classifications of the maximum sets in \cite{Sh,W,SO}.
     \pgfmathsetmacro{\x}{\a+0.5*\b}\pgfmathsetmacro{\y}{0.8660254*\b}
     \pgfmathparse{abs(\x)<3.3 && abs(\y)<2.7 ? 1 : 0}
     \ifnum\pgfmathresult=1 \fill[gray!45] (\x,\y) circle (1pt);\fi}
+  \unit{0/0/1/0,0/0/0/1,0/0/-1/1,0/0/-1/0,0/0/0/-1,0/0/1/-1,1/0/0/1,1/0/1/-1,1/0/1/1,1/0/2/-1,0/1/-1/1,0/1/1/1,0/1/-1/2,0/1/0/2,-1/1/-1/0,-1/1/-1/2,-1/1/-2/1,-1/0/0/-1,-1/0/-2/1,-1/0/-1/-1,-1/0/-2/0,0/-1/1/-1,0/-1/-1/-1,0/-1/1/-2,1/-1/1/-2,1/-1/2/-1,1/-1/2/-2,1/1/0/2,-1/2/0/2,-2/1/-2/0,-1/-1/-2/0,1/-2/2/-2,2/-1/2/-2}
   \pts{0/0,1/0,0/1,-1/1,-1/0,0/-1,1/-1,1/1,-1/2,-2/1,-1/-1,1/-2,2/-1}
   \extra{-2/0,0/2,2/-2}
   \node at (0,-2.6) {$E_2$};
 \end{scope}
 \end{tikzpicture}
 \caption{The two sixteen-point sets with seven distances. The thirteen black points form $H$; the three
-hollow points differ. Grey dots are other points of the triangular lattice.}
+hollow points differ. Segments join the pairs at the shortest distance. Grey dots are other points
+of the triangular lattice.}
 \label{fig:E}
 \end{figure}
 
@@ -764,18 +768,20 @@ seven-distance set that is not contained in a sixteen-point one.
 \centering
 \begin{tikzpicture}[scale=0.62]
 \def\pts#1{\foreach \a/\b in {#1} {\fill (\a+0.5*\b, 0.8660254*\b) circle (3.2pt);}}
+\def\unit#1{\foreach \a/\b/\c/\d in {#1} {\draw[line width=0.9pt,black!70] (\a+0.5*\b, 0.8660254*\b) -- (\c+0.5*\d, 0.8660254*\d);}}
 \def\extra#1{\foreach \a/\b in {#1} {\filldraw[fill=white,line width=1pt] (\a+0.5*\b, 0.8660254*\b) circle (3.8pt);}}
 \def\gone#1{\foreach \a/\b in {#1} {\draw[line width=0.8pt] (\a+0.5*\b-0.13, 0.8660254*\b-0.13) -- (\a+0.5*\b+0.13, 0.8660254*\b+0.13) (\a+0.5*\b-0.13, 0.8660254*\b+0.13) -- (\a+0.5*\b+0.13, 0.8660254*\b-0.13);}}
   \foreach \a in {-3,...,3} \foreach \b in {-3,...,3} {
     \pgfmathsetmacro{\x}{\a+0.5*\b}\pgfmathsetmacro{\y}{0.8660254*\b}
     \pgfmathparse{abs(\x)<3.3 && abs(\y)<2.7 ? 1 : 0}
     \ifnum\pgfmathresult=1 \fill[gray!45] (\x,\y) circle (1pt);\fi}
+  \unit{0/0/1/0,0/0/0/1,0/0/-1/1,0/0/-1/0,0/0/0/-1,0/0/1/-1,1/0/0/1,1/0/1/-1,1/0/1/1,1/0/2/-1,1/0/2/0,0/1/-1/1,0/1/1/1,0/1/-1/2,0/1/0/2,-1/1/-1/0,-1/1/-1/2,-1/1/-2/2,-1/0/0/-1,0/-1/1/-1,0/-1/1/-2,1/-1/1/-2,1/-1/2/-1,1/1/2/0,1/1/0/2,1/1/2/1,-1/2/0/2,-1/2/-2/2,2/-1/2/0,2/0/2/1}
   \pts{0/0,1/0,0/1,-1/1,-1/0,0/-1,1/-1,1/1,-1/2,1/-2,2/-1}
   \gone{-1/-1,-2/1}
   \extra{2/0,0/2,-2/2,2/1}
 \end{tikzpicture}
 \caption{The set $F$: eleven points of $H$ (black), the two points of $H$ that are left out (crosses), and
-four further lattice points (hollow).}
+four further lattice points (hollow). Segments join the pairs at the shortest distance.}
 \label{fig:F}
 \end{figure}
 
