@@ -19,6 +19,12 @@
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 
+% A theorem that opens with a list: start the paragraph after the header and forbid a page
+% break before the list, so the header stays with the body.
+\makeatletter
+\newcommand{\listbody}{\leavevmode\@beginparpenalty=\@M\relax}
+\makeatother
+
 \newcommand{\R}{\mathbb{R}}
 \newcommand{\Z}{\mathbb{Z}}
 \newcommand{\Q}{\mathbb{Q}}
@@ -32,7 +38,7 @@
 \author{Alon Amit}
 \author{Claude (Anthropic)}
 
-\date{18 November 2026}
+\date{4 December 2026}
 
 \begin{document}
 
@@ -50,7 +56,9 @@ most seven distances contains such a ten-point set, including a new elementary p
 points whose diameter graph is a $13$-cycle and which determine at most seven distances form a regular
 $13$-gon; and an exhaustive extension search in exact arithmetic. The same methods show that there are
 exactly sixteen fifteen-point sets with at most seven distances, one of which is not contained in a
-sixteen-point set.
+sixteen-point set, and exactly $84$ fourteen-point sets. As a by-product we recover $g(5)=12$ and $g(6)=13$
+together with their maximum sets, and classify all sets of eleven to thirteen points with at most six
+distances.
 \end{abstract}
 
 \maketitle
@@ -84,7 +92,7 @@ similar: the squared distance $4$ occurs $20$ times in $E_1$ and $18$ times in $
 (Figure~\ref{fig:E}).
 
 \begin{theorem}\label{thm:main}
-\leavevmode
+\listbody
 \begin{enumerate}
 \item Every set of points in the plane that determines at most seven distinct distances has at most
   sixteen points. Hence $g(7)=16$.
@@ -98,7 +106,11 @@ Erdős and Fishburn stated above holds for $k=7$.
 
 The same methods also classify the fifteen-point sets with seven distances: there are sixteen of them up to
 similarity, and one is not contained in a sixteen-point set (Theorem~\ref{thm:15} in
-Section~\ref{sec:fifteen}).
+Section~\ref{sec:fifteen}). There are $84$ fourteen-point sets with seven distances
+(Theorem~\ref{thm:14} in Section~\ref{sec:fourteen}). Running the extension search with six distances in
+place of seven classifies the sets of at least eleven points with at most six distances
+(Theorem~\ref{thm:six} in Section~\ref{sec:six}); this gives new, independent proofs of $g(5)=12$ and
+$g(6)=13$ and of the classifications of the maximum sets in \cite{Sh,W,SO}.
 
 \begin{figure}[t]
 \centering
@@ -154,17 +166,23 @@ Three ingredients deserve mention.
   a cycle. We give an elementary proof (Lemma~\ref{lem:C13}).
 \item All computations are exact: integers, rational numbers and algebraic numbers represented in
   number fields, with signs of real algebraic numbers certified by isolating intervals with rational
-  endpoints. No floating-point number takes part in a decision.
+  endpoints. No floating-point number takes part in a decision. The one exception is in
+  Section~\ref{sec:fourteen}, where some combinations of points are excluded by certified interval
+  arithmetic.
 \end{itemize}
 
 \subsection*{Software and data}
 Everything needed to check the proof is in the folder \texttt{tools/16-7-proof} of the repository
-\repo{}; the version described here is commit \texttt{e10d2f9}. It contains a Jupyter notebook
-\texttt{two-shapes.ipynb} that carries out or checks every step in about three and a half minutes using
-only Python and SymPy, the programs \texttt{certificates/generate.py} and \texttt{certificates/check.py}
+\repo{}. It contains a Jupyter notebook \texttt{two-shapes.ipynb} that carries out or checks every
+step of the proofs of Theorems~\ref{thm:main} and~\ref{thm:15} in about three and a half minutes using
+only Python and SymPy; the programs \texttt{fourteen/fourteen.py} and \texttt{six/six\_distances.py} for
+Sections~\ref{sec:fourteen} and~\ref{sec:six}; the programs \texttt{certificates/generate.py} and \texttt{certificates/check.py}
 discussed in Section~\ref{sec:patterns}, and the lists of patterns. The two large certificate files
-($0.22$ GB compressed) are attached to the release \texttt{certificates-v1} of the same repository. A
-rendered version of the notebook is at \url{https://affinemess.com/16-7-proof.html}.
+($0.22$ GB compressed) are attached to the release \texttt{certificates-v1} of the same repository
+(tag on commit \texttt{e10d2f9}). A
+rendered version of the notebook is at \url{https://affinemess.com/16-7-proof.html}, and a live copy that
+runs in a web browser, with nothing to install, is at
+\url{https://alonamit1729.github.io/live-notebooks/16-7-proof.html}.
 Section~\ref{sec:computation} lists exactly what the proof takes from the literature and from computation.
 
 \section{Distance patterns and certificates}\label{sec:defs}
@@ -385,7 +403,7 @@ Let $X$ be a finite set in the plane with diameter $D$. The \emph{diameter graph
 distance $D$. Let $X_D$ be the set of points on at least one of its edges and $m=|X_D|$.
 
 \begin{lemma}\label{lem:diam}
-\leavevmode
+\listbody
 \begin{enumerate}
 \item Every point of $X_D$ is a vertex of $\conv X$; in particular $X_D$ is in strictly convex position.
 \item Any two edges of the diameter graph meet, at a common endpoint or at a point interior to both.
@@ -856,6 +874,159 @@ Section~\ref{sec:extensions}, applied to the $282$ cores with five points added 
 it finds exactly these fifteen. The regular $15$-gon contains no core.
 \end{remark}
 
+\section{Fourteen points}\label{sec:fourteen}
+
+The same methods, with eight-point sets in place of nine-point ones, determine the fourteen-point sets. Write
+$R_m$ for the vertex set of a regular $m$-gon.
+
+\begin{theorem}\label{thm:14}
+Up to similarity there are exactly $84$ sets of fourteen points in the plane with at most seven distances:
+$R_{14}$; $R_{15}$ minus a vertex; $R_{13}$ together with its centre; and $81$ pieces of the triangular
+lattice, which are exactly the fourteen-point sets whose squared distances are proportional to
+$1,3,4,7,9,12,13$. Four of the $81$ are $F$ minus a point. All $84$ sets have exactly seven distances.
+\end{theorem}
+
+\subsection{Eight points suffice}
+\begin{lemma}\label{lem:eight}
+Every set $X$ of fourteen points in the plane with at most seven distances is $R_{14}$, or $R_{15}$ minus a
+vertex, or contains eight points with at most six distances.
+\end{lemma}
+
+\begin{proof}
+If $\conv X$ has at least fourteen vertices, Lemma~\ref{lem:hull} shows that $X$ is $R_{14}$ or $R_{15}$ minus
+a vertex. Otherwise $m\le13$ by Lemma~\ref{lem:diam}(1). If the diameter graph restricted to $X_D$ is not a
+single cycle, Lemma~\ref{lem:diam}(3) gives $A=I\cup(X\setminus X_D)$ with at least $14-\lfloor m/2\rfloor\ge8$
+points and at most six distances. If it is a single cycle and $m\le11$, every other point of the cycle gives
+$|A|=14-\frac{m+1}2\ge8$. If it is a single cycle and $m=13$, then $X_D$ is a regular $13$-gon by
+Lemma~\ref{lem:C13}, and any eight of its vertices have at most six distances.
+\end{proof}
+
+\subsection{The eight-point sets}
+By Proposition~\ref{prop:A}, every eight-point set with at most six distances has one of the $1565$ patterns of
+$L_8$. They are solved as in Section~\ref{sec:realisations}, with the $35$ principal minors of $G^0$.
+
+\begin{proposition}[computer-assisted]\label{prop:eight}
+Of the $1565$ patterns of $L_8$, $1551$ have finitely many solutions, which give $2171$ planar point sets.
+Each of the other $14$ has a curve of solutions: its lexicographic Gröbner basis consists of linear equations
+and one conic in two of the squared lengths.
+\end{proposition}
+
+Each of the $14$ conics is parametrised by the lines through a small rational point on it, the
+parametrisation is checked against the basis, and the points of the conic that it misses are treated
+separately.
+
+\subsection{Extending eight points}
+\begin{proposition}[computer-assisted]\label{prop:extend14}
+Every set of fourteen points with at most seven distances that contains one of the eight-point sets of
+Proposition~\ref{prop:eight} is $R_{13}$ with its centre, or has squared distances proportional to
+$1,3,4,7,9,12,13$.
+\end{proposition}
+
+Let $K$ be one of the eight-point sets and $b=7-|\Delta(K)|\in\{1,2,3\}$ the budget. Let $y$ be a point that
+can be added, $S$ the set of points of $K$ at squared distances in $\Delta(K)$ from $y$, and $r=8-|S|$.
+\begin{enumerate}
+\item If some value occurs three times among the eight squared distances from $y$, then $y$ is the
+  circumcentre of three points of $K$.
+\item Otherwise every value occurs at most twice. Then $r\le2b$, so $|S|\ge8-2b\ge2$, and at least $r-b$ of
+  the new values occur exactly twice.
+\item If $S$ contains three non-collinear points, $y$ is determined by its squared distances to one of them,
+  as in Section~\ref{sec:extensions}. The triples used are a family of non-collinear triples such that every
+  set of $8-2b$ points of $K$ that is not collinear contains one of them (all non-collinear triples when
+  $b=3$).
+\item Otherwise $S$ is collinear, so $K$ has $8-2b$ collinear points. For each new value taken twice, $y$ lies
+  on the perpendicular bisector of the two points of $K$ at that distance.
+  \begin{itemize}
+  \item If two of these bisectors meet in a point, that point is $y$.
+  \item If there is just one bisector $L$ (distinct parallel bisectors admit no $y$), take $u,v\in S$, at
+    squared distances $\rho,\sigma$ from $y$. The equation $|y-u|^2-|y-v|^2=\rho-\sigma$ defines a line
+    perpendicular to $uv$. If it is not parallel to $L$, it meets $L$ in $y$. If it is, then $L$ is
+    perpendicular to $uv$ and meets the line $uv$ in a point $f$, and $y=f\pm h\nu$, where $\nu$ is a unit
+    normal of $uv$ and $h^2=\rho-|f-u|^2$.
+  \item If no new value is taken twice, then $r\le b$ and $S$ consists of at least $8-b$ collinear points;
+    the foot $f$ of $y$ on their line is determined by $\rho-\sigma$ for two of them, and again
+    $y=f\pm h\nu$.
+  \end{itemize}
+\end{enumerate}
+Each point so found is kept as a candidate if its squared distances to $K$ contain at most $b$ new values,
+and compatible sets of six candidates are found by the depth-first search of Section~\ref{sec:extensions}.
+
+\emph{Points outside the field.} The number $h$ in the last two cases need not lie in the number field of $K$.
+Whether it does is decided exactly, by factoring $x^2-h^2$ over that field. If it does not, the squared
+distances from $f\pm h\nu$ to the points of $K$ have the form $a+hc$ with $a,c$ in the field, and are compared
+exactly as pairs $(a,c)$. The few such points that pass are then combined with the other candidates in a
+search that uses certified interval arithmetic: a combination is discarded only when the intervals force more
+than $b$ different new values. No combination survives this search, so none of these points occurs in a
+fourteen-point set.
+
+\emph{The families.} As in Section~\ref{sec:fifteen}, everything is done over $\Q(s)$, where $s$ is the
+parameter of the conic. Some candidate points are admissible for every $s$; for every six of them, the new
+values they produce are compared with $s$ an indeterminate. Every other candidate, every degeneration of the
+construction, and every choice of six among the candidates admissible for all $s$ yields a polynomial in $s$,
+and a fourteen-point set can contain $K(s_0)$ only if $s_0$ is a root of one of them. At each real root at
+which $K(s_0)$ is a genuine point set with the given pattern, $K(s_0)$ is extended exactly as a rigid set,
+in the number field $\Q(s_0)$. The families have between $182$ and $358$ such special values each.
+
+\emph{Result.} The extensions give $82$ fourteen-point sets up to similarity: $81$ with squared distances
+proportional to $1,3,4,7,9,12,13$, and $R_{13}$ with its centre. The computation takes about $68$ minutes on
+two cores (program \texttt{fourteen/fourteen.py}).
+
+\begin{proposition}[computer-assisted]\label{prop:palette14}
+Up to congruence, there are exactly $81$ sets of fourteen points in the plane all of whose squared distances
+lie in $\Pi$. Four of them are $F$ minus a point.
+\end{proposition}
+
+The search is that of Proposition~\ref{prop:palette}, looking for eleven candidate points.
+
+\begin{proof}[Proof of Theorem~\ref{thm:14}]
+Let $X$ be a set of fourteen points with at most seven distances, other than $R_{14}$ and $R_{15}$ minus a
+vertex. By Lemma~\ref{lem:eight} and Propositions~\ref{prop:A} and~\ref{prop:eight}, $X$ contains a set
+similar to one of the eight-point sets of Proposition~\ref{prop:eight}. By
+Proposition~\ref{prop:extend14}, $X$ is similar to $R_{13}$ with its centre or has squared distances
+proportional to those of $\Pi$, and then Proposition~\ref{prop:palette14} applies. Conversely, $R_{14}$ and
+$R_{15}$ minus a vertex have seven distances, and so does $R_{13}$ with its centre: the six chords and the
+circumradius, which is not a chord because $13$ is not a multiple of $6$. No fourteen-point set has six
+distances or fewer (Theorem~\ref{thm:six} below, or \cite{W}). The $84$ sets are pairwise non-similar.
+\end{proof}
+
+\begin{remark}
+None of the $84$ sets lies in a continuous family of fourteen-point sets with seven distances. Such a family
+would contain a continuous family of eight-point sets with at most six distances; but a rigid eight-point set
+extends through finitely many candidate points, and each of the $14$ families extends only at finitely many
+values of its parameter. As a partial check, extending the $282$ ten-point sets of Proposition~\ref{prop:B}
+by four points gives the same $81$ lattice sets and $R_{13}$ with its centre; this does not test the sets that
+contain no ten-point set with at most six distances.
+\end{remark}
+
+\section{Sets with at most six distances}\label{sec:six}
+
+Every set of more than ten points with at most six distances contains ten points with at most six distances,
+that is, a core. So the search of Section~\ref{sec:extensions}, run with budget $b=6-|\Delta(K)|\in\{0,1\}$,
+finds all of them. Since $10-2b\ge8$, the candidate argument applies without change.
+
+\begin{theorem}[computer-assisted]\label{thm:six}
+Up to similarity, the planar sets of at least eleven points with at most six distances are as follows.
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+points & 11 & 11 & 12 & 12 & 13\\
+distances & 5 & 6 & 5 & 6 & 6\\
+number of sets & 4 & 64 & 1 & 14 & 3\\
+\bottomrule
+\end{tabular}
+\end{center}
+There are none with fourteen or more points. In particular $g(5)=12$ and $g(6)=13$; the twelve-point set with
+five distances is the piece of the triangular lattice with rows of $3,4,3,2$ points, and the thirteen-point
+sets with six distances are $R_{13}$, $R_{12}$ with its centre, and the lattice piece $H$.
+\end{theorem}
+
+This recovers, independently, the results of Erdős and Fishburn \cite{EF} ($g(5)=12$), Shinohara \cite{Sh}
+(uniqueness of the twelve-point set), Wei \cite{W} and Szöllősi and Östergård \cite{SO} ($g(6)=13$ and the
+three thirteen-point sets), and Wei's classification of eleven-point five-distance sets \cite{W11}: $R_{11}$
+and three lattice pieces. The fourteen twelve-point six-distance sets are ten lattice pieces, $R_{13}$ minus a
+vertex, $R_{12}$, $R_{12}$ with its centre minus a vertex, and $R_{11}$ with its centre. The largest number of
+points reached by each of the $282$ cores is $10$, $11$, $12$ and $13$ for $26$, $4$, $173$ and $79$ cores
+respectively. The search takes under half a minute (program \texttt{six/six\_distances.py}).
+
 \section{A consistency check}\label{sec:check}
 
 The following test uses none of the machinery of Section~\ref{sec:extensions} and could have failed. List the
@@ -875,7 +1046,8 @@ completions agree with the search of Section~\ref{sec:extensions} pattern by pat
 \subsection*{Published results}
 \begin{enumerate}
 \item Theorem~\ref{thm:altman} (Altman; Fishburn), used in Lemma~\ref{lem:hull}.
-\item Lemma~\ref{lem:diam}(3), from \cite[Lemmas 3--5 and 9]{W}, used in Proposition~\ref{prop:core}.
+\item Lemma~\ref{lem:diam}(3), from \cite[Lemmas 3--5 and 9]{W}, used in Proposition~\ref{prop:core} and
+  Lemmas~\ref{lem:nine} and~\ref{lem:eight}.
 \end{enumerate}
 Lemma~\ref{lem:diam}(1),(2) and Lemma~\ref{lem:C13} are proved here. No result of \cite{SO} is used; their
 Table~9 agrees with our Table~\ref{tab:levels}.
@@ -887,10 +1059,13 @@ Table~9 agrees with our Table~\ref{tab:levels}.
   and the validity of $527{,}338$ certificates (\texttt{check.py}, about $45$ core-minutes).
 \item Proposition~\ref{prop:B}: that the $228$ systems have no solutions besides the $282$ found depends on
   SymPy's Gröbner bases, cross-checked with FLINT; that every solution is realised is checked directly.
-  The same applies to Proposition~\ref{prop:nine} (SymPy only).
+  The same applies to Propositions~\ref{prop:nine} and~\ref{prop:eight} (SymPy only).
 \item Propositions~\ref{prop:extend} and~\ref{prop:palette} and Corollary~\ref{cor:17}: exhaustive searches
   in exact arithmetic, under a minute together. Propositions~\ref{prop:extend15} and~\ref{prop:palette15}:
-  the same kind of search, about $16$ minutes on two cores.
+  the same kind of search, about $16$ minutes on two cores. Propositions~\ref{prop:extend14}
+  and~\ref{prop:palette14}: the same kind of search, with certified interval arithmetic for the points
+  outside the field, about $68$ minutes on two cores. Theorem~\ref{thm:six}: the search of
+  Proposition~\ref{prop:extend} with six distances, under half a minute.
 \end{enumerate}
 Section~\ref{sec:check} is an independent test of items 2 and 3. The whole classification was also
 obtained earlier by a different computation, using certified real-root isolation with msolve in place of
@@ -907,14 +1082,17 @@ section. It was run with Python~3.13 and SymPy~1.14.
 
 \subsection*{Authorship}
 Alon Amit posed the problem and directed the research. Claude, an AI model developed by Anthropic, developed
-the proofs and the software, carried out the computations and wrote the manuscript. This version replaces an
-earlier one (by A.~Amit and GPT-6 Astra), which proved $g(7)=16$ by a related route that relied on the
-published enumeration of \cite{SO} and on a computer-assisted proof of the thirteen-cycle lemma; the proof
-of Lemma~\ref{lem:hull} is taken from it.
+the proofs and the software, carried out the computations and wrote the manuscript. An earlier paper by
+A.~Amit and GPT-6 Astra \cite{AA} proved $g(7)=16$ by a related route that relied on the published
+enumeration of \cite{SO} and on a computer-assisted proof of the thirteen-cycle lemma; the proof of
+Lemma~\ref{lem:hull} is adapted from it.
 
 \begin{thebibliography}{99}
 
 \bibitem{A} E. Altman, On a problem of P. Erdős, \emph{Amer. Math. Monthly} \textbf{70} (1963), 148--157.
+
+\bibitem{AA} A. Amit and GPT-6 Astra, The maximum cardinality of a planar seven-distance set, Hexagon
+\texttt{2610.00534v1} (2026).
 
 \bibitem{BY} L.-R. Bao and W.-H. Yu, Constructions of large $m$-distance sets on triangular lattice,
 arXiv:2509.00880 (2025).
@@ -937,11 +1115,17 @@ Math.} \textbf{160} (1996), 115--125.
 \bibitem{sympy} A. Meurer et al., SymPy: symbolic computing in Python, \emph{PeerJ Comput. Sci.} \textbf{3}
 (2017), e103.
 
+\bibitem{Sh} M. Shinohara, Uniqueness of maximum planar five-distance sets, \emph{Discrete Math.}
+\textbf{308} (2008), 3048--3055.
+
 \bibitem{SO} F. Szöllősi and P. R. J. Östergård, Constructions of maximum few-distance sets in Euclidean
 spaces, \emph{Electron. J. Combin.} \textbf{27}(1) (2020), \#P1.23.
 
 \bibitem{W} X. Wei, A proof of Erdős--Fishburn's conjecture for $g(6)=13$, \emph{Electron. J. Combin.}
 \textbf{19}(4) (2012), \#P38.
+
+\bibitem{W11} X. Wei, Classification of eleven-point five-distance sets in the plane, \emph{Ars Combin.}
+\textbf{102} (2011).
 
 \end{thebibliography}
 
