@@ -1,0 +1,5 @@
+R14 old values 7 candidates 1 [(0.0, 0.0)]
+R15-v old values 7 candidates 2 [(0.0, 0.0), (1.0, 0.0)]
+R13+c old values 7 candidates 0 []
+R13 distances 6 budget 2 candidates 1 largest set 14
+R15 distances 7 budget 1 candidates 1 largest set 16

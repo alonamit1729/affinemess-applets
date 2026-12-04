@@ -1,0 +1,775 @@
+0 {'nodes': 1, 'gram': 1} {}  0.2
+1 {'nodes': 1, 'gram': 1} {}  0.1
+2 {'nodes': 1, 'gram': 1} {}  0.1
+3 {'nodes': 1, 'gram': 1} {}  0.1
+4 {'nodes': 1, 'gram': 1} {}  0.1
+5 {'nodes': 1, 'gram': 1} {}  0.1
+6 {'nodes': 1, 'gram': 1} {}  0.1
+7 {'nodes': 1, 'gram': 1} {}  0.1
+8 {'nodes': 1, 'gram': 1} {}  0.1
+9 {'nodes': 1, 'gram': 1} {}  0.1
+10 {'nodes': 1, 'gram': 1} {}  0.1
+11 {'nodes': 1, 'gram': 1} {}  0.1
+12 {'nodes': 1, 'gram': 1} {}  0.1
+13 {'nodes': 1, 'gram': 1} {}  0.1
+14 {'nodes': 1, 'gram': 1} {}  0.1
+15 {'nodes': 1, 'gram': 1} {}  0.1
+16 {'nodes': 1, 'gram': 1} {}  0.1
+17 {'nodes': 1, 'gram': 1} {}  0.1
+18 {'nodes': 1, 'gram': 1} {}  0.1
+19 {'nodes': 1, 'gram': 1} {}  0.1
+20 {'nodes': 1, 'gram': 1} {}  0.1
+21 {'nodes': 1, 'gram': 1} {}  0.1
+22 {'nodes': 1, 'gram': 1} {}  0.1
+23 {'nodes': 1, 'gram': 1} {}  0.1
+24 {'nodes': 1, 'gram': 1} {}  0.1
+25 {'nodes': 1, 'gram': 1} {}  0.1
+26 {'nodes': 1, 'gram': 1} {}  0.1
+27 {'nodes': 1, 'gram': 1} {}  0.1
+28 {'nodes': 1, 'gram': 1} {}  0.1
+29 {'nodes': 1, 'gram': 1} {}  0.1
+30 {'nodes': 1, 'gram': 1} {}  0.1
+31 {'nodes': 1, 'gram': 1} {}  0.1
+32 {'nodes': 1, 'gram': 1} {}  0.1
+33 {'nodes': 1, 'gram': 1} {}  0.1
+34 {'nodes': 1, 'gram': 1} {}  0.1
+35 {'nodes': 1, 'gram': 1} {}  0.1
+36 {'nodes': 1, 'gram': 1} {}  0.1
+37 {'nodes': 1, 'gram': 1} {}  0.1
+38 {'nodes': 1, 'gram': 1} {}  0.1
+39 {'nodes': 1, 'gram': 1} {}  0.1
+40 {'nodes': 1, 'gram': 1} {}  0.1
+41 {'nodes': 1, 'gram': 1} {}  0.1
+42 {'nodes': 1, 'gram': 1} {}  0.1
+43 {'nodes': 1, 'gram': 1} {}  0.1
+44 {'nodes': 1, 'gram': 1} {}  0.1
+45 {'nodes': 1, 'gram': 1} {}  0.1
+46 {'nodes': 1, 'gram': 1} {}  0.1
+47 {'nodes': 1, 'gram': 1} {}  0.1
+48 {'nodes': 1, 'gram': 1} {}  0.1
+49 {'nodes': 1, 'gram': 1} {}  0.1
+50 {'nodes': 1, 'gram': 1} {}  0.1
+51 {'nodes': 1, 'gram': 1} {}  0.1
+52 {'nodes': 1, 'gram': 1} {}  0.1
+53 {'nodes': 1, 'gram': 1} {}  0.1
+54 {'nodes': 1, 'gram': 1} {}  0.1
+55 {'nodes': 1, 'gram': 1} {}  0.1
+56 {'nodes': 1, 'gram': 1} {}  0.1
+57 {'nodes': 1, 'gram': 1} {}  0.1
+58 {'nodes': 1, 'gram': 1} {}  0.1
+59 {'nodes': 1, 'gram': 1} {}  0.1
+60 {'nodes': 1, 'gram': 1} {}  0.1
+61 {'nodes': 1, 'gram': 1} {}  0.1
+62 {'nodes': 1, 'gram': 1} {}  0.1
+63 {'nodes': 1, 'gram': 1} {}  0.1
+64 {'nodes': 1, 'gram': 1} {}  0.1
+65 {'nodes': 1, 'gram': 1} {}  0.1
+66 {'nodes': 1, 'gram': 1} {}  0.1
+67 {'nodes': 1, 'gram': 1} {}  0.1
+68 {'nodes': 1, 'gram': 1} {}  0.1
+69 {'nodes': 1, 'gram': 1} {}  0.1
+70 {'nodes': 1, 'gram': 1} {}  0.1
+71 {'nodes': 1, 'gram': 1} {}  0.1
+72 {'nodes': 1, 'gram': 1} {}  0.1
+73 {'nodes': 1, 'gram': 1} {}  0.1
+74 {'nodes': 1, 'gram': 1} {}  0.1
+75 {'nodes': 1, 'gram': 1} {}  0.1
+76 {'nodes': 1, 'gram': 1} {}  0.1
+77 {'nodes': 1, 'gram': 1} {}  0.1
+78 {'nodes': 1, 'gram': 1} {}  0.1
+79 {'nodes': 1, 'gram': 1} {}  0.1
+80 {'nodes': 1, 'gram': 1} {}  0.1
+81 {'nodes': 1, 'gram': 1} {}  0.1
+82 {'nodes': 1, 'gram': 1} {}  0.1
+83 {'nodes': 1, 'gram': 1} {}  0.1
+84 {'nodes': 1, 'gram': 1} {}  0.1
+85 {'nodes': 1, 'gram': 1} {}  0.1
+86 {'nodes': 1, 'gram': 1} {}  0.1
+87 {'nodes': 1, 'gram': 1} {}  0.1
+88 {'nodes': 1, 'gram': 1} {}  0.1
+89 {'nodes': 1, 'gram': 1} {}  0.1
+90 {'nodes': 1, 'gram': 1} {}  0.1
+91 {'nodes': 1, 'gram': 1} {}  0.1
+92 {'nodes': 1, 'gram': 1} {}  0.1
+93 {'nodes': 1, 'gram': 1} {}  0.1
+94 {'nodes': 1, 'gram': 1} {}  0.1
+95 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+96 {'nodes': 1, 'gram': 1} {}  0.1
+97 {'nodes': 1, 'gram': 1} {}  0.1
+98 {'nodes': 1, 'gram': 1} {}  0.1
+99 {'nodes': 1, 'gram': 1} {}  0.1
+100 {'nodes': 1, 'gram': 1} {}  0.1
+101 {'nodes': 1, 'gram': 1} {}  0.1
+102 {'nodes': 1, 'gram': 1} {}  0.1
+103 {'nodes': 1, 'gram': 1} {}  0.1
+104 {'nodes': 1, 'gram': 1} {}  0.1
+105 {'nodes': 1, 'gram': 1} {}  0.1
+106 {'nodes': 1, 'gram': 1} {}  0.1
+107 {'nodes': 1, 'gram': 1} {}  0.1
+108 {'nodes': 1, 'gram': 1} {}  0.1
+109 {'nodes': 1, 'gram': 1} {}  0.1
+110 {'nodes': 1, 'gram': 1} {}  0.1
+111 {'nodes': 1, 'gram': 1} {}  0.1
+112 {'nodes': 1, 'gram': 1} {}  0.1
+113 {'nodes': 1, 'gram': 1} {}  0.1
+114 {'nodes': 1, 'gram': 1} {}  0.1
+115 {'nodes': 1, 'gram': 1} {}  0.1
+116 {'nodes': 1, 'gram': 1} {}  0.1
+117 {'nodes': 1, 'gram': 1} {}  0.1
+118 {'nodes': 1, 'gram': 1} {}  0.1
+119 {'nodes': 1, 'gram': 1} {}  0.1
+120 {'nodes': 1, 'gram': 1} {}  0.1
+121 {'nodes': 1, 'gram': 1} {}  0.1
+122 {'nodes': 1, 'gram': 1} {}  0.1
+123 {'nodes': 1, 'gram': 1} {}  0.1
+124 {'nodes': 1, 'gram': 1} {}  0.1
+125 {'nodes': 1, 'gram': 1} {}  0.1
+126 {'nodes': 1, 'gram': 1} {}  0.1
+127 {'nodes': 1, 'gram': 1} {}  0.1
+128 {'nodes': 1, 'gram': 1} {}  0.1
+129 {'nodes': 1, 'gram': 1} {}  0.1
+130 {'nodes': 1, 'gram': 1} {}  0.1
+131 {'nodes': 1, 'gram': 1} {}  0.1
+132 {'nodes': 1, 'gram': 1} {}  0.1
+133 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+134 {'nodes': 1, 'gram': 1} {}  0.1
+135 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+136 {'nodes': 1, 'gram': 1} {}  0.1
+137 {'nodes': 1, 'gram': 1} {}  0.1
+138 {'nodes': 1, 'gram': 1} {}  0.1
+139 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+140 {'nodes': 1, 'gram': 1} {}  0.1
+141 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+142 {'nodes': 1, 'gram': 1} {}  0.1
+143 {'nodes': 1, 'gram': 1} {}  0.1
+144 {'nodes': 1, 'gram': 1} {}  0.1
+145 {'nodes': 1, 'gram': 1} {}  0.1
+146 {'nodes': 1, 'gram': 1} {}  0.1
+147 {'nodes': 1, 'gram': 1} {}  0.1
+148 {'nodes': 1, 'gram': 1} {}  0.1
+149 {'nodes': 1, 'gram': 1} {}  0.1
+150 {'nodes': 1, 'gram': 1} {}  0.1
+151 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+152 {'nodes': 1, 'gram': 1} {}  0.1
+153 {'nodes': 1, 'gram': 1} {}  0.1
+154 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+155 {'nodes': 1, 'gram': 1} {}  0.1
+156 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+157 {'nodes': 1, 'gram': 1} {}  0.1
+158 {'nodes': 1, 'gram': 1} {}  0.1
+159 {'nodes': 1, 'gram': 1} {}  0.1
+160 {'nodes': 1, 'gram': 1} {}  0.1
+161 {'nodes': 1, 'gram': 1} {}  0.1
+162 {'nodes': 1, 'gram': 1} {}  0.1
+163 {'nodes': 1, 'gram': 1} {}  0.1
+164 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+165 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+166 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+167 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+168 {'nodes': 1, 'gram': 1} {}  0.1
+169 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+170 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+171 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+172 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+173 {'nodes': 1, 'gram': 1} {}  0.1
+174 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+175 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+176 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+177 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+178 {'nodes': 1, 'gram': 1} {}  0.1
+179 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+180 {'nodes': 1, 'gram': 1} {}  0.1
+181 {'nodes': 1, 'gram': 1} {}  0.1
+182 {'nodes': 1, 'gram': 1} {}  0.1
+183 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+184 {'nodes': 1, 'gram': 1} {}  0.1
+185 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+186 {'nodes': 1, 'gram': 1} {}  0.1
+187 {'nodes': 1, 'gram': 1} {}  0.1
+188 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+189 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+190 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+191 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+192 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+193 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+194 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+195 {'nodes': 1, 'gram': 1} {}  0.1
+196 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+197 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+198 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+199 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+200 {'nodes': 1, 'circle>=8': 1} {10: 1}  0.1
+201 {'nodes': 1, 'circle>=8': 1} {10: 1}  0.1
+202 {'nodes': 1, 'circle>=8': 1} {9: 1}  0.1
+203 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+204 {'nodes': 1, 'circle>=8': 1} {10: 1}  0.1
+205 {'nodes': 1, 'circle>=8': 1} {10: 1}  0.1
+206 {'nodes': 1, 'circle>=8': 1} {10: 1}  0.1
+207 {'nodes': 1, 'gram': 1} {}  0.1
+208 {'nodes': 1, 'gram': 1} {}  0.1
+209 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+210 {'nodes': 1, 'gram': 1} {}  0.1
+211 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+212 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+213 {'nodes': 1, 'gram': 1} {}  0.1
+214 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+215 {'nodes': 1, 'gram': 1} {}  0.1
+216 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+217 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+218 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+219 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+220 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+221 {'nodes': 1, 'gram': 1} {}  0.1
+222 {'nodes': 1, 'gram': 1} {}  0.1
+223 {'nodes': 1, 'gram': 1} {}  0.1
+224 {'nodes': 1, 'gram': 1} {}  0.1
+225 {'nodes': 1, 'gram': 1} {}  0.1
+226 {'nodes': 1, 'gram': 1} {}  0.1
+227 {'nodes': 1, 'gram': 1} {}  0.1
+228 {'nodes': 1, 'gram': 1} {}  0.1
+229 {'nodes': 1, 'gram': 1} {}  0.1
+230 {'nodes': 1, 'gram': 1} {}  0.1
+231 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+232 {'nodes': 1, 'gram': 1} {}  0.1
+233 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+234 {'nodes': 1, 'gram': 1} {}  0.1
+235 {'nodes': 1, 'gram': 1} {}  0.1
+236 {'nodes': 1, 'gram': 1} {}  0.1
+237 {'nodes': 1, 'gram': 1} {}  0.1
+238 {'nodes': 1, 'gram': 1} {}  0.1
+239 {'nodes': 1, 'gram': 1} {}  0.1
+240 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+241 {'nodes': 1, 'gram': 1} {}  0.1
+242 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+243 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+244 {'nodes': 1, 'gram': 1} {}  0.1
+245 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+246 {'nodes': 1, 'gram': 1} {}  0.1
+247 {'nodes': 1, 'gram': 1} {}  0.1
+248 {'nodes': 1, 'gram': 1} {}  0.1
+249 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+250 {'nodes': 1, 'gram': 1} {}  0.1
+251 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+252 {'nodes': 1, 'gram': 1} {}  0.1
+253 {'nodes': 1, 'gram': 1} {}  0.1
+254 {'nodes': 1, 'gram': 1} {}  0.1
+255 {'nodes': 1, 'gram': 1} {}  0.1
+256 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+257 {'nodes': 1, 'gram': 1} {}  0.1
+258 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+259 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+260 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+261 {'nodes': 1, 'gram': 1} {}  0.1
+262 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+263 {'nodes': 1, 'gram': 1} {}  0.1
+264 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+265 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+266 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+267 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+268 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+269 {'nodes': 1, 'gram': 1} {}  0.1
+270 {'nodes': 1, 'gram': 1} {}  0.1
+271 {'nodes': 1, 'gram': 1} {}  0.1
+272 {'nodes': 1, 'gram': 1} {}  0.1
+273 {'nodes': 1, 'gram': 1} {}  0.1
+274 {'nodes': 1, 'gram': 1} {}  0.1
+275 {'nodes': 1, 'gram': 1} {}  0.1
+276 {'nodes': 1, 'gram': 1} {}  0.1
+277 {'nodes': 1, 'gram': 1} {}  0.1
+278 {'nodes': 1, 'gram': 1} {}  0.1
+279 {'nodes': 1, 'gram': 1} {}  0.1
+280 {'nodes': 1, 'gram': 1} {}  0.1
+281 {'nodes': 1, 'gram': 1} {}  0.1
+282 {'nodes': 1, 'gram': 1} {}  0.1
+283 {'nodes': 1, 'gram': 1} {}  0.1
+284 {'nodes': 1, 'gram': 1} {}  0.1
+285 {'nodes': 1, 'gram': 1} {}  0.1
+286 {'nodes': 1, 'gram': 1} {}  0.1
+287 {'nodes': 1, 'gram': 1} {}  0.1
+288 {'nodes': 1, 'gram': 1} {}  0.1
+289 {'nodes': 1, 'gram': 1} {}  0.1
+290 {'nodes': 1, 'gram': 1} {}  0.1
+291 {'nodes': 1, 'gram': 1} {}  0.2
+292 {'nodes': 1, 'gram': 1} {}  0.1
+293 {'nodes': 1, 'gram': 1} {}  0.1
+294 {'nodes': 1, 'gram': 1} {}  0.1
+295 {'nodes': 1, 'gram': 1} {}  0.1
+296 {'nodes': 1, 'gram': 1} {}  0.1
+297 {'nodes': 1, 'gram': 1} {}  0.1
+298 {'nodes': 1, 'gram': 1} {}  0.1
+299 {'nodes': 1, 'gram': 1} {}  0.1
+300 {'nodes': 1, 'gram': 1} {}  0.1
+301 {'nodes': 1, 'gram': 1} {}  0.1
+302 {'nodes': 1, 'gram': 1} {}  0.1
+303 {'nodes': 1, 'gram': 1} {}  0.1
+304 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+305 {'nodes': 1, 'gram': 1} {}  0.1
+306 {'nodes': 1, 'gram': 1} {}  0.1
+307 {'nodes': 1, 'gram': 1} {}  0.1
+308 {'nodes': 1, 'gram': 1} {}  0.1
+309 {'nodes': 1, 'gram': 1} {}  0.1
+310 {'nodes': 1, 'gram': 1} {}  0.1
+311 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+312 {'nodes': 1, 'gram': 1} {}  0.1
+313 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+314 {'nodes': 1, 'gram': 1} {}  0.1
+315 {'nodes': 1, 'gram': 1} {}  0.1
+316 {'nodes': 1, 'gram': 1} {}  0.1
+317 {'nodes': 1, 'gram': 1} {}  0.1
+318 {'nodes': 1, 'gram': 1} {}  0.1
+319 {'nodes': 1, 'gram': 1} {}  0.1
+320 {'nodes': 1, 'gram': 1} {}  0.1
+321 {'nodes': 1, 'gram': 1} {}  0.1
+322 {'nodes': 1, 'gram': 1} {}  0.1
+323 {'nodes': 1, 'gram': 1} {}  0.1
+324 {'nodes': 1, 'gram': 1} {}  0.1
+325 {'nodes': 1, 'gram': 1} {}  0.1
+326 {'nodes': 1, 'gram': 1} {}  0.1
+327 {'nodes': 1, 'gram': 1} {}  0.1
+328 {'nodes': 1, 'gram': 1} {}  0.1
+329 {'nodes': 1, 'gram': 1} {}  0.1
+330 {'nodes': 1, 'gram': 1} {}  0.1
+331 {'nodes': 1, 'gram': 1} {}  0.1
+332 {'nodes': 1, 'gram': 1} {}  0.1
+333 {'nodes': 1, 'gram': 1} {}  0.1
+334 {'nodes': 1, 'gram': 1} {}  0.1
+335 {'nodes': 1, 'gram': 1} {}  0.1
+336 {'nodes': 1, 'gram': 1} {}  0.1
+337 {'nodes': 1, 'gram': 1} {}  0.1
+338 {'nodes': 1, 'gram': 1} {}  0.2
+339 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+340 {'nodes': 1, 'gram': 1} {}  0.1
+341 {'nodes': 1, 'gram': 1} {}  0.1
+342 {'nodes': 1, 'gram': 1} {}  0.1
+343 {'nodes': 1, 'gram': 1} {}  0.1
+344 {'nodes': 1, 'gram': 1} {}  0.1
+345 {'nodes': 1, 'gram': 1} {}  0.1
+346 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+347 {'nodes': 1, 'gram': 1} {}  0.1
+348 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+349 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+350 {'nodes': 1, 'gram': 1} {}  0.1
+351 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+352 {'nodes': 1, 'gram': 1} {}  0.1
+353 {'nodes': 1, 'gram': 1} {}  0.1
+354 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+355 {'nodes': 1, 'gram': 1} {}  0.1
+356 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+357 {'nodes': 1, 'gram': 1} {}  0.1
+358 {'nodes': 1, 'gram': 1} {}  0.1
+359 {'nodes': 1, 'gram': 1} {}  0.1
+360 {'nodes': 1, 'gram': 1} {}  0.1
+361 {'nodes': 1, 'gram': 1} {}  0.1
+362 {'nodes': 1, 'gram': 1} {}  0.1
+363 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+364 {'nodes': 1, 'gram': 1} {}  0.1
+365 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+366 {'nodes': 1, 'gram': 1} {}  0.1
+367 {'nodes': 1, 'gram': 1} {}  0.1
+368 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+369 {'nodes': 1, 'gram': 1} {}  0.1
+370 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+371 {'nodes': 1, 'gram': 1} {}  0.1
+372 {'nodes': 1, 'gram': 1} {}  0.1
+373 {'nodes': 1, 'gram': 1} {}  0.1
+374 {'nodes': 1, 'gram': 1} {}  0.1
+375 {'nodes': 1, 'gram': 1} {}  0.1
+376 {'nodes': 1, 'gram': 1} {}  0.1
+377 {'nodes': 1, 'gram': 1} {}  0.1
+378 {'nodes': 1, 'gram': 1} {}  0.1
+379 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+380 {'nodes': 1, 'gram': 1} {}  0.1
+381 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+382 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+383 {'nodes': 1, 'gram': 1} {}  0.1
+384 {'nodes': 1, 'gram': 1} {}  0.1
+385 {'nodes': 1, 'gram': 1} {}  0.1
+386 {'nodes': 1, 'gram': 1} {}  0.1
+387 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+388 {'nodes': 1, 'gram': 1} {}  0.1
+389 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.2
+390 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+391 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+392 {'nodes': 1, 'gram': 1} {}  0.1
+393 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+394 {'nodes': 1, 'gram': 1} {}  0.1
+395 {'nodes': 1, 'gram': 1} {}  0.1
+396 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+397 {'nodes': 1, 'gram': 1} {}  0.1
+398 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+399 {'nodes': 1, 'gram': 1} {}  0.1
+400 {'nodes': 1, 'gram': 1} {}  0.1
+401 {'nodes': 1, 'gram': 1} {}  0.1
+402 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+403 {'nodes': 1, 'gram': 1} {}  0.1
+404 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+405 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+406 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+407 {'nodes': 1, 'gram': 1} {}  0.1
+408 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+409 {'nodes': 1, 'gram': 1} {}  0.1
+410 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+411 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+412 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+413 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+414 {'nodes': 1, 'gram': 1} {}  0.1
+415 {'nodes': 1, 'gram': 1} {}  0.1
+416 {'nodes': 1, 'gram': 1} {}  0.1
+417 {'nodes': 1, 'gram': 1} {}  0.1
+418 {'nodes': 1, 'gram': 1} {}  0.1
+419 {'nodes': 1, 'gram': 1} {}  0.1
+420 {'nodes': 1, 'gram': 1} {}  0.1
+421 {'nodes': 1, 'gram': 1} {}  0.1
+422 {'nodes': 1, 'gram': 1} {}  0.1
+423 {'nodes': 1, 'gram': 1} {}  0.1
+424 {'nodes': 1, 'gram': 1} {}  0.1
+425 {'nodes': 1, 'gram': 1} {}  0.1
+426 {'nodes': 1, 'gram': 1} {}  0.1
+427 {'nodes': 1, 'gram': 1} {}  0.1
+428 {'nodes': 1, 'gram': 1} {}  0.1
+429 {'nodes': 1, 'gram': 1} {}  0.1
+430 {'nodes': 1, 'gram': 1} {}  0.1
+431 {'nodes': 1, 'gram': 1} {}  0.1
+432 {'nodes': 1, 'gram': 1} {}  0.1
+433 {'nodes': 1, 'gram': 1} {}  0.1
+434 {'nodes': 1, 'gram': 1} {}  0.1
+435 {'nodes': 1, 'gram': 1} {}  0.1
+436 {'nodes': 1, 'gram': 1} {}  0.1
+437 {'nodes': 1, 'gram': 1} {}  0.1
+438 {'nodes': 1, 'gram': 1} {}  0.1
+439 {'nodes': 1, 'gram': 1} {}  0.1
+440 {'nodes': 1, 'gram': 1} {}  0.1
+441 {'nodes': 1, 'gram': 1} {}  0.1
+442 {'nodes': 1, 'gram': 1} {}  0.1
+443 {'nodes': 1, 'gram': 1} {}  0.1
+444 {'nodes': 1, 'gram': 1} {}  0.1
+445 {'nodes': 1, 'gram': 1} {}  0.1
+446 {'nodes': 1, 'gram': 1} {}  0.2
+447 {'nodes': 1, 'gram': 1} {}  0.1
+448 {'nodes': 1, 'gram': 1} {}  0.1
+449 {'nodes': 1, 'gram': 1} {}  0.1
+450 {'nodes': 1, 'gram': 1} {}  0.1
+451 {'nodes': 1, 'gram': 1} {}  0.1
+452 {'nodes': 1, 'gram': 1} {}  0.1
+453 {'nodes': 1, 'gram': 1} {}  0.1
+454 {'nodes': 1, 'gram': 1} {}  0.1
+455 {'nodes': 1, 'gram': 1} {}  0.1
+456 {'nodes': 1, 'gram': 1} {}  0.1
+457 {'nodes': 1, 'gram': 1} {}  0.1
+458 {'nodes': 1, 'gram': 1} {}  0.1
+459 {'nodes': 1, 'gram': 1} {}  0.1
+460 {'nodes': 1, 'gram': 1} {}  0.1
+461 {'nodes': 1, 'gram': 1} {}  0.1
+462 {'nodes': 1, 'gram': 1} {}  0.1
+463 {'nodes': 1, 'gram': 1} {}  0.1
+464 {'nodes': 1, 'gram': 1} {}  0.1
+465 {'nodes': 1, 'gram': 1} {}  0.1
+466 {'nodes': 1, 'gram': 1} {}  0.1
+467 {'nodes': 1, 'gram': 1} {}  0.1
+468 {'nodes': 1, 'gram': 1} {}  0.1
+469 {'nodes': 1, 'gram': 1} {}  0.1
+470 {'nodes': 1, 'gram': 1} {}  0.1
+471 {'nodes': 1, 'gram': 1} {}  0.1
+472 {'nodes': 1, 'gram': 1} {}  0.1
+473 {'nodes': 1, 'gram': 1} {}  0.1
+474 {'nodes': 1, 'gram': 1} {}  0.1
+475 {'nodes': 1, 'gram': 1} {}  0.1
+476 {'nodes': 1, 'gram': 1} {}  0.1
+477 {'nodes': 1, 'gram': 1} {}  0.1
+478 {'nodes': 1, 'gram': 1} {}  0.1
+479 {'nodes': 1, 'gram': 1} {}  0.1
+480 {'nodes': 1, 'gram': 1} {}  0.1
+481 {'nodes': 1, 'gram': 1} {}  0.1
+482 {'nodes': 1, 'gram': 1} {}  0.1
+483 {'nodes': 1, 'gram': 1} {}  0.1
+484 {'nodes': 1, 'gram': 1} {}  0.1
+485 {'nodes': 1, 'gram': 1} {}  0.1
+486 {'nodes': 1, 'gram': 1} {}  0.1
+487 {'nodes': 1, 'gram': 1} {}  0.1
+488 {'nodes': 1, 'gram': 1} {}  0.1
+489 {'nodes': 1, 'gram': 1} {}  0.1
+490 {'nodes': 1, 'gram': 1} {}  0.1
+491 {'nodes': 1, 'gram': 1} {}  0.1
+492 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+493 {'nodes': 1, 'gram': 1} {}  0.1
+494 {'nodes': 1, 'gram': 1} {}  0.1
+495 {'nodes': 1, 'gram': 1} {}  0.1
+496 {'nodes': 1, 'gram': 1} {}  0.1
+497 {'nodes': 1, 'gram': 1} {}  0.1
+498 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+499 {'nodes': 1, 'gram': 1} {}  0.1
+500 {'nodes': 1, 'gram': 1} {}  0.1
+501 {'nodes': 1, 'gram': 1} {}  0.1
+502 {'nodes': 1, 'gram': 1} {}  0.1
+503 {'nodes': 1, 'gram': 1} {}  0.1
+504 {'nodes': 1, 'gram': 1} {}  0.1
+505 {'nodes': 1, 'gram': 1} {}  0.1
+506 {'nodes': 1, 'gram': 1} {}  0.1
+507 {'nodes': 1, 'gram': 1} {}  0.1
+508 {'nodes': 1, 'gram': 1} {}  0.1
+509 {'nodes': 1, 'gram': 1} {}  0.1
+510 {'nodes': 1, 'gram': 1} {}  0.1
+511 {'nodes': 1, 'gram': 1} {}  0.1
+512 {'nodes': 1, 'gram': 1} {}  0.1
+513 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.2
+514 {'nodes': 1, 'gram': 1} {}  0.1
+515 {'nodes': 1, 'gram': 1} {}  0.1
+516 {'nodes': 1, 'gram': 1} {}  0.1
+517 {'nodes': 1, 'gram': 1} {}  0.1
+518 {'nodes': 1, 'gram': 1} {}  0.1
+519 {'nodes': 1, 'gram': 1} {}  0.1
+520 {'nodes': 1, 'gram': 1} {}  0.1
+521 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+522 {'nodes': 1, 'gram': 1} {}  0.1
+523 {'nodes': 1, 'gram': 1} {}  0.1
+524 {'nodes': 1, 'gram': 1} {}  0.1
+525 {'nodes': 1, 'gram': 1} {}  0.1
+526 {'nodes': 1, 'gram': 1} {}  0.1
+527 {'nodes': 1, 'gram': 1} {}  0.1
+528 {'nodes': 1, 'gram': 1} {}  0.1
+529 {'nodes': 1, 'gram': 1} {}  0.1
+530 {'nodes': 1, 'gram': 1} {}  0.1
+531 {'nodes': 1, 'gram': 1} {}  0.1
+532 {'nodes': 1, 'gram': 1} {}  0.1
+533 {'nodes': 1, 'gram': 1} {}  0.1
+534 {'nodes': 1, 'gram': 1} {}  0.1
+535 {'nodes': 1, 'gram': 1} {}  0.1
+536 {'nodes': 1, 'gram': 1} {}  0.1
+537 {'nodes': 1, 'gram': 1} {}  0.1
+538 {'nodes': 1, 'gram': 1} {}  0.1
+539 {'nodes': 1, 'gram': 1} {}  0.1
+540 {'nodes': 1, 'gram': 1} {}  0.1
+541 {'nodes': 1, 'gram': 1} {}  0.1
+542 {'nodes': 1, 'gram': 1} {}  0.1
+543 {'nodes': 1, 'gram': 1} {}  0.1
+544 {'nodes': 1, 'gram': 1} {}  0.1
+545 {'nodes': 1, 'gram': 1} {}  0.1
+546 {'nodes': 1, 'gram': 1} {}  0.1
+547 {'nodes': 1, 'gram': 1} {}  0.1
+548 {'nodes': 1, 'gram': 1} {}  0.1
+549 {'nodes': 1, 'gram': 1} {}  0.1
+550 {'nodes': 1, 'gram': 1} {}  0.1
+551 {'nodes': 1, 'gram': 1} {}  0.1
+552 {'nodes': 1, 'gram': 1} {}  0.1
+553 {'nodes': 1, 'gram': 1} {}  0.1
+554 {'nodes': 1, 'gram': 1} {}  0.1
+555 {'nodes': 1, 'gram': 1} {}  0.1
+556 {'nodes': 1, 'gram': 1} {}  0.1
+557 {'nodes': 1, 'gram': 1} {}  0.1
+558 {'nodes': 1, 'gram': 1} {}  0.1
+559 {'nodes': 1, 'gram': 1} {}  0.1
+560 {'nodes': 1, 'gram': 1} {}  0.1
+561 {'nodes': 1, 'gram': 1} {}  0.1
+562 {'nodes': 1, 'gram': 1} {}  0.1
+563 {'nodes': 1, 'gram': 1} {}  0.1
+564 {'nodes': 1, 'gram': 1} {}  0.1
+565 {'nodes': 1, 'gram': 1} {}  0.1
+566 {'nodes': 1, 'gram': 1} {}  0.1
+567 {'nodes': 1, 'gram': 1} {}  0.1
+568 {'nodes': 1, 'gram': 1} {}  0.1
+569 {'nodes': 1, 'gram': 1} {}  0.1
+570 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+571 {'nodes': 1, 'gram': 1} {}  0.1
+572 {'nodes': 1, 'gram': 1} {}  0.1
+573 {'nodes': 1, 'gram': 1} {}  0.1
+574 {'nodes': 1, 'gram': 1} {}  0.1
+575 {'nodes': 1, 'gram': 1} {}  0.1
+576 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+577 {'nodes': 1, 'gram': 1} {}  0.1
+578 {'nodes': 1, 'gram': 1} {}  0.1
+579 {'nodes': 1, 'gram': 1} {}  0.1
+580 {'nodes': 1, 'gram': 1} {}  0.1
+581 {'nodes': 1, 'gram': 1} {}  0.1
+582 {'nodes': 1, 'gram': 1} {}  0.1
+583 {'nodes': 1, 'gram': 1} {}  0.1
+584 {'nodes': 1, 'gram': 1} {}  0.1
+585 {'nodes': 1, 'gram': 1} {}  0.1
+586 {'nodes': 1, 'gram': 1} {}  0.3
+587 {'nodes': 1, 'gram': 1} {}  0.1
+588 {'nodes': 1, 'gram': 1} {}  0.1
+589 {'nodes': 1, 'gram': 1} {}  0.1
+590 {'nodes': 1, 'gram': 1} {}  0.1
+591 {'nodes': 1, 'gram': 1} {}  0.1
+592 {'nodes': 1, 'gram': 1} {}  0.1
+593 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+594 {'nodes': 1, 'gram': 1} {}  0.1
+595 {'nodes': 1, 'gram': 1} {}  0.1
+596 {'nodes': 1, 'gram': 1} {}  0.1
+597 {'nodes': 1, 'gram': 1} {}  0.1
+598 {'nodes': 1, 'gram': 1} {}  0.1
+599 {'nodes': 1, 'gram': 1} {}  0.1
+600 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+601 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+602 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+603 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+604 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+605 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+606 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+607 {'nodes': 1, 'gram': 1} {}  0.1
+608 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+609 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+610 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+611 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+612 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+613 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+614 {'nodes': 1, 'gram': 1} {}  0.1
+615 {'nodes': 1, 'gram': 1} {}  0.1
+616 {'nodes': 1, 'gram': 1} {}  0.1
+617 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+618 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+619 {'nodes': 1, 'gram': 1} {}  0.1
+620 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+621 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+622 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+623 {'nodes': 1, 'gram': 1} {}  0.1
+624 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+625 {'nodes': 1, 'gram': 1} {}  0.1
+626 {'nodes': 1, 'gram': 1} {}  0.1
+627 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+628 {'nodes': 1, 'gram': 1} {}  0.1
+629 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+630 {'nodes': 1, 'gram': 1} {}  0.1
+631 {'nodes': 1, 'gram': 1} {}  0.1
+632 {'nodes': 1, 'gram': 1} {}  0.1
+633 {'nodes': 1, 'gram': 1} {}  0.1
+634 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+635 {'nodes': 1, 'gram': 1} {}  0.1
+636 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+637 {'nodes': 1, 'gram': 1} {}  0.1
+638 {'nodes': 1, 'gram': 1} {}  0.1
+639 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+640 {'nodes': 1, 'gram': 1} {}  0.1
+641 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+642 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+643 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+644 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+645 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+646 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+647 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+648 {'nodes': 1, 'gram': 1} {}  0.1
+649 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+650 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+651 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+652 {'nodes': 1, 'gram': 1} {}  0.1
+653 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+654 {'nodes': 1, 'gram': 1} {}  0.1
+655 {'nodes': 1, 'gram': 1} {}  0.1
+656 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+657 {'nodes': 1, 'gram': 1} {}  0.1
+658 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+659 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+660 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+661 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+662 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+663 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+664 {'nodes': 1, 'gram': 1} {}  0.1
+665 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+666 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+667 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+668 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+669 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+670 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+671 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.3
+672 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+673 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+674 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+675 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+676 {'nodes': 1, 'gram': 1} {}  0.1
+677 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+678 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+679 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+680 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+681 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+682 {'nodes': 1, 'gram': 1} {}  0.1
+683 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+684 {'nodes': 1, 'gram': 1} {}  0.1
+685 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+686 {'nodes': 1, 'gram': 1} {}  0.1
+687 {'nodes': 1, 'gram': 1} {}  0.1
+688 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+689 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+690 {'nodes': 1, 'gram': 1} {}  0.1
+691 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+692 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+693 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+694 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+695 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+696 {'nodes': 1, 'circle>=8': 1} {10: 1}  0.1
+697 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+698 {'nodes': 1, 'gram': 1} {}  0.1
+699 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+700 {'nodes': 1, 'gram': 1} {}  0.1
+701 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+702 {'nodes': 1, 'gram': 1} {}  0.1
+703 {'nodes': 1, 'gram': 1} {}  0.1
+704 {'nodes': 1, 'gram': 1} {}  0.1
+705 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+706 {'nodes': 1, 'gram': 1} {}  0.1
+707 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+708 {'nodes': 1, 'gram': 1} {}  0.1
+709 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+710 {'nodes': 1, 'gram': 1} {}  0.1
+711 {'nodes': 1, 'gram': 1} {}  0.1
+712 {'nodes': 1, 'gram': 1} {}  0.1
+713 {'nodes': 1, 'gram': 1} {}  0.1
+714 {'nodes': 1, 'gram': 1} {}  0.1
+715 {'nodes': 1, 'gram': 1} {}  0.1
+716 {'nodes': 1, 'gram': 1} {}  0.1
+717 {'nodes': 1, 'gram': 1} {}  0.1
+718 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+719 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+720 {'nodes': 1, 'gram': 1} {}  0.1
+721 {'nodes': 1, 'gram': 1} {}  0.1
+722 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+723 {'nodes': 1, 'gram': 1} {}  0.1
+724 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+725 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+726 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+727 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+728 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+729 {'nodes': 1, 'gram': 1} {}  0.1
+730 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+731 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+732 {'nodes': 1, 'circle>=8': 1} {8: 1}  0.1
+733 {'nodes': 1, 'circle>=8': 1} {9: 1}  0.1
+734 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+735 {'nodes': 1, 'circle>=8': 1} {10: 1}  0.1
+736 {'nodes': 1, 'circle>=8': 1} {10: 1}  0.1
+737 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+738 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+739 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+740 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+741 {'nodes': 1, 'circle>=8': 1} {11: 1}  0.1
+742 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+743 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+744 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+745 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+746 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+747 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+748 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+749 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+750 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+751 {'nodes': 1, 'circle>=8': 1} {12: 1}  0.1
+752 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+753 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+754 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+755 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+756 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+757 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+758 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+759 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+760 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+761 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+762 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+763 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+764 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+765 {'nodes': 1, 'circle>=8': 1} {13: 1}  0.1
+766 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+767 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.3
+768 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+769 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+770 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+771 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+772 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+773 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1
+774 {'nodes': 1, 'circle>=8': 1} {14: 1}  0.1

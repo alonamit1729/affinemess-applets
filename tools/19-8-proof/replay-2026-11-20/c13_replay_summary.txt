@@ -1,0 +1,2 @@
+Replay of the archived certificate (unwidened box), 20 Nov 2026: 10,584 words, statistics identical word by word to c6_a/c6_b.jsonl.
+Totals: {"letters": 114746, "closure": 1735018, "corner": 27319, "count": 239484, "near": 10584, "chain": 5988, "nullface": 4065}

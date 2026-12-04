@@ -1,0 +1,53 @@
+{"i": 1, "stats": {"nodes": 2829, "G": 1415}, "circles": {}, "survivors": [], "sec": 21.3}
+{"i": 3, "stats": {"nodes": 1995, "G": 998}, "circles": {}, "survivors": [], "sec": 12.9}
+{"i": 5, "stats": {"nodes": 5225, "G": 2613}, "circles": {}, "survivors": [], "sec": 38.6}
+{"i": 7, "stats": {"nodes": 4303, "G": 2152}, "circles": {}, "survivors": [], "sec": 30.9}
+{"i": 9, "stats": {"nodes": 1571, "G": 786}, "circles": {}, "survivors": [], "sec": 12.1}
+{"i": 11, "stats": {"nodes": 2521, "G": 1261}, "circles": {}, "survivors": [], "sec": 25.3}
+{"i": 13, "stats": {"nodes": 2841, "G": 1421}, "circles": {}, "survivors": [], "sec": 17.9}
+{"i": 15, "stats": {"nodes": 1049, "G": 525}, "circles": {}, "survivors": [], "sec": 5.3}
+{"i": 17, "stats": {"nodes": 1803, "G": 902}, "circles": {}, "survivors": [], "sec": 10.1}
+{"i": 19, "stats": {"nodes": 3593, "G": 1797}, "circles": {}, "survivors": [], "sec": 23.2}
+{"i": 21, "stats": {"nodes": 2563, "G": 1282}, "circles": {}, "survivors": [], "sec": 16.2}
+{"i": 23, "stats": {"nodes": 887, "G": 444}, "circles": {}, "survivors": [], "sec": 5.0}
+{"i": 25, "stats": {"nodes": 1095, "G": 548}, "circles": {}, "survivors": [], "sec": 6.1}
+{"i": 27, "stats": {"nodes": 1881, "G": 941}, "circles": {}, "survivors": [], "sec": 11.6}
+{"i": 29, "stats": {"nodes": 2245, "G": 1123}, "circles": {}, "survivors": [], "sec": 13.5}
+{"i": 31, "stats": {"nodes": 2665, "G": 1333}, "circles": {}, "survivors": [], "sec": 20.3}
+{"i": 33, "stats": {"nodes": 1785, "G": 893}, "circles": {}, "survivors": [], "sec": 11.1}
+{"i": 35, "stats": {"nodes": 1015, "G": 508}, "circles": {}, "survivors": [], "sec": 5.4}
+{"i": 37, "stats": {"nodes": 2131, "G": 1066}, "circles": {}, "survivors": [], "sec": 13.1}
+{"i": 39, "stats": {"nodes": 1527, "G": 764}, "circles": {}, "survivors": [], "sec": 8.0}
+{"i": 41, "stats": {"nodes": 1433, "G": 717}, "circles": {}, "survivors": [], "sec": 7.9}
+{"i": 43, "stats": {"nodes": 4367, "G": 2184}, "circles": {}, "survivors": [], "sec": 30.1}
+{"i": 45, "stats": {"nodes": 2307, "G": 1154}, "circles": {}, "survivors": [], "sec": 14.8}
+{"i": 47, "stats": {"nodes": 1063, "G": 532}, "circles": {}, "survivors": [], "sec": 6.4}
+{"i": 49, "stats": {"nodes": 4043, "G": 2022}, "circles": {}, "survivors": [], "sec": 26.6}
+{"i": 51, "stats": {"nodes": 3049, "G": 1525}, "circles": {}, "survivors": [], "sec": 21.0}
+{"i": 53, "stats": {"nodes": 3947, "G": 1974}, "circles": {}, "survivors": [], "sec": 29.1}
+{"i": 55, "stats": {"nodes": 1325, "G": 663}, "circles": {}, "survivors": [], "sec": 7.3}
+{"i": 57, "stats": {"nodes": 1429, "G": 715}, "circles": {}, "survivors": [], "sec": 8.2}
+{"i": 59, "stats": {"nodes": 2219, "G": 1110}, "circles": {}, "survivors": [], "sec": 13.4}
+{"i": 61, "stats": {"nodes": 1253, "G": 627}, "circles": {}, "survivors": [], "sec": 6.7}
+{"i": 63, "stats": {"nodes": 1447, "G": 724}, "circles": {}, "survivors": [], "sec": 7.8}
+{"i": 65, "stats": {"nodes": 2829, "G": 1415}, "circles": {}, "survivors": [], "sec": 20.2}
+{"i": 67, "stats": {"nodes": 2637, "G": 1319}, "circles": {}, "survivors": [], "sec": 18.0}
+{"i": 69, "stats": {"nodes": 1981, "G": 991}, "circles": {}, "survivors": [], "sec": 13.4}
+{"i": 71, "stats": {"nodes": 3125, "G": 1563}, "circles": {}, "survivors": [], "sec": 22.1}
+{"i": 73, "stats": {"nodes": 3911, "G": 1956}, "circles": {}, "survivors": [], "sec": 27.9}
+{"i": 75, "stats": {"nodes": 2331, "G": 1166}, "circles": {}, "survivors": [], "sec": 15.4}
+{"i": 77, "stats": {"nodes": 2689, "G": 1345}, "circles": {}, "survivors": [], "sec": 18.7}
+{"i": 79, "stats": {"nodes": 4039, "G": 2020}, "circles": {}, "survivors": [], "sec": 31.4}
+{"i": 81, "stats": {"nodes": 9817, "G": 4907, "circle leaf": 2}, "circles": {"14": 2}, "survivors": [], "sec": 82.1}
+{"i": 83, "stats": {"nodes": 8223, "G": 4111, "circle leaf": 1}, "circles": {"14": 1}, "survivors": [], "sec": 69.6}
+{"i": 85, "stats": {"nodes": 6909, "G": 3454, "circle leaf": 1}, "circles": {"14": 1}, "survivors": [], "sec": 58.4}
+{"i": 87, "stats": {"nodes": 7841, "G": 3921}, "circles": {}, "survivors": [], "sec": 66.4}
+{"i": 89, "stats": {"nodes": 4409, "G": 2205}, "circles": {}, "survivors": [], "sec": 35.5}
+{"i": 91, "stats": {"nodes": 6447, "G": 3224}, "circles": {}, "survivors": [], "sec": 53.1}
+{"i": 93, "stats": {"nodes": 4655, "G": 2328}, "circles": {}, "survivors": [], "sec": 37.0}
+{"i": 95, "stats": {"nodes": 6973, "G": 3487}, "circles": {}, "survivors": [], "sec": 59.1}
+{"i": 97, "stats": {"nodes": 5293, "G": 2647}, "circles": {}, "survivors": [], "sec": 45.0}
+{"i": 99, "stats": {"nodes": 6629, "G": 3315}, "circles": {}, "survivors": [], "sec": 53.8}
+{"i": 101, "stats": {"nodes": 7955, "G": 3978}, "circles": {}, "survivors": [], "sec": 69.7}
+{"i": 103, "stats": {"nodes": 7101, "G": 3551}, "circles": {}, "survivors": [], "sec": 58.5}
+{"i": 105, "stats": {"nodes": 11849, "circle leaf": 14, "G4": 80, "G": 5831}, "circles": {"14": 14}, "survivors": [], "sec": 124.0}

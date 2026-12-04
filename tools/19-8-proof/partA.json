@@ -1,0 +1,422 @@
+[
+{
+"set": 0,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 1,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 2,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 3,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 4,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 5,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 6,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 7,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 8,
+"candidates": 12,
+"max_added": 5
+},
+{
+"set": 9,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 10,
+"candidates": 10,
+"max_added": 5
+},
+{
+"set": 11,
+"candidates": 7,
+"max_added": 5
+},
+{
+"set": 12,
+"candidates": 8,
+"max_added": 4
+},
+{
+"set": 13,
+"candidates": 7,
+"max_added": 5
+},
+{
+"set": 14,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 15,
+"candidates": 10,
+"max_added": 5
+},
+{
+"set": 16,
+"candidates": 7,
+"max_added": 5
+},
+{
+"set": 17,
+"candidates": 8,
+"max_added": 4
+},
+{
+"set": 18,
+"candidates": 7,
+"max_added": 5
+},
+{
+"set": 19,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 20,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 21,
+"candidates": 7,
+"max_added": 5
+},
+{
+"set": 22,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 23,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 24,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 25,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 26,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 27,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 28,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 29,
+"candidates": 7,
+"max_added": 5
+},
+{
+"set": 30,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 31,
+"candidates": 7,
+"max_added": 4
+},
+{
+"set": 32,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 33,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 34,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 35,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 36,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 37,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 38,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 39,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 40,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 41,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 42,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 43,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 44,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 45,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 46,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 47,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 48,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 49,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 50,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 51,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 52,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 53,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 54,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 55,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 56,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 57,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 58,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 59,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 60,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 61,
+"candidates": 7,
+"max_added": 4
+},
+{
+"set": 62,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 63,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 64,
+"candidates": 9,
+"max_added": 5
+},
+{
+"set": 65,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 66,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 67,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 68,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 69,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 70,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 71,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 72,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 73,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 74,
+"candidates": 6,
+"max_added": 5
+},
+{
+"set": 75,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 76,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 77,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 78,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 79,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": 80,
+"candidates": 5,
+"max_added": 5
+},
+{
+"set": "R14",
+"candidates": 1,
+"max_added": 1
+},
+{
+"set": "R15-v",
+"candidates": 2,
+"max_added": 2
+},
+{
+"set": "R13+c",
+"candidates": 0,
+"max_added": 0
+}
+]

@@ -1,0 +1,5 @@
+R14 shift 0: propagation ok True, planarity contradiction False, largest circle 14
+R14 shift 1: propagation ok True, planarity contradiction False, largest circle 14
+R15 shift 0: propagation ok True, planarity contradiction False, largest circle 15
+R15 shift 1: propagation ok True, planarity contradiction False, largest circle 15
+H2 quadruples checked: 3876, failures 0

@@ -1,0 +1,61 @@
+{"idx": 1, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 2, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 3, "stats": {"nodes": 4, "gram": 3}, "leaves": []}
+{"idx": 4, "stats": {"nodes": 3, "gram": 2}, "leaves": []}
+{"idx": 5, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 6, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 7, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 8, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 0, "stats": {"nodes": 28, "gram": 18, "leaf": 1}, "leaves": [{"circles": [[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "steps": {"1": [1], "2": [2], "3": [3], "4": [4], "5": [5], "6": [8]}}]}
+{"idx": 10, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 9, "stats": {"nodes": 377, "gram": 193}, "leaves": []}
+{"idx": 12, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 11, "stats": {"nodes": 646, "gram": 339}, "leaves": []}
+{"idx": 13, "stats": {"nodes": 728, "gram": 389}, "leaves": []}
+{"idx": 15, "stats": {"nodes": 223, "gram": 127, "leaf": 1}, "leaves": [{"circles": [[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "steps": {"1": [1], "2": [2], "3": [3], "4": [4], "5": [6], "6": [8]}}]}
+{"idx": 16, "stats": {"nodes": 445, "gram": 230}, "leaves": []}
+{"idx": 17, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 18, "stats": {"nodes": 891, "gram": 452}, "leaves": []}
+{"idx": 14, "stats": {"nodes": 4127, "gram": 2413}, "leaves": []}
+{"idx": 20, "stats": {"nodes": 2319, "gram": 1232}, "leaves": []}
+{"idx": 19, "stats": {"nodes": 5667, "gram": 3251}, "leaves": []}
+{"idx": 21, "stats": {"nodes": 3970, "gram": 2112}, "leaves": []}
+{"idx": 22, "stats": {"nodes": 4250, "gram": 2321}, "leaves": []}
+{"idx": 24, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 25, "stats": {"nodes": 555, "gram": 284}, "leaves": []}
+{"idx": 26, "stats": {"nodes": 108, "gram": 69, "leaf": 1}, "leaves": [{"circles": [[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "steps": {"1": [1], "2": [2], "3": [3], "4": [4], "5": [7], "6": [8]}}]}
+{"idx": 27, "stats": {"nodes": 105, "gram": 61}, "leaves": []}
+{"idx": 28, "stats": {"nodes": 7, "gram": 5}, "leaves": []}
+{"idx": 29, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 23, "stats": {"nodes": 10106, "gram": 5458}, "leaves": []}
+{"idx": 31, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 30, "stats": {"nodes": 11696, "gram": 5992}, "leaves": []}
+{"idx": 32, "stats": {"nodes": 24786, "gram": 13498}, "leaves": []}
+{"idx": 34, "stats": {"nodes": 2441, "gram": 1286}, "leaves": []}
+{"idx": 35, "stats": {"nodes": 3216, "gram": 1779}, "leaves": []}
+{"idx": 36, "stats": {"nodes": 4466, "gram": 2339, "leaf": 1}, "leaves": [{"circles": [[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "steps": {"1": [1], "2": [2], "3": [3], "4": [5], "5": [6], "6": [8]}}]}
+{"idx": 33, "stats": {"nodes": 33842, "gram": 19366, "gram-lift": 5}, "leaves": []}
+{"idx": 38, "stats": {"nodes": 6127, "gram": 3180}, "leaves": []}
+{"idx": 39, "stats": {"nodes": 4334, "gram": 2214}, "leaves": []}
+{"idx": 37, "stats": {"nodes": 14521, "gram": 7734}, "leaves": []}
+{"idx": 40, "stats": {"nodes": 17355, "gram": 9180}, "leaves": []}
+{"idx": 41, "stats": {"nodes": 13817, "gram": 7162}, "leaves": []}
+{"idx": 43, "stats": {"nodes": 2821, "gram": 1446}, "leaves": []}
+{"idx": 44, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 45, "stats": {"nodes": 534, "gram": 268}, "leaves": []}
+{"idx": 42, "stats": {"nodes": 22878, "gram": 12098}, "leaves": []}
+{"idx": 47, "stats": {"nodes": 10002, "gram": 5255}, "leaves": []}
+{"idx": 46, "stats": {"nodes": 44559, "gram": 24317, "leaf": 1}, "leaves": [{"circles": [[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "steps": {"1": [1], "2": [2], "3": [3], "4": [5], "5": [7], "6": [8]}}]}
+{"idx": 48, "stats": {"nodes": 33147, "gram": 17553}, "leaves": []}
+{"idx": 50, "stats": {"nodes": 34576, "gram": 18308}, "leaves": []}
+{"idx": 51, "stats": {"nodes": 1, "gram": 1}, "leaves": []}
+{"idx": 52, "stats": {"nodes": 3799, "gram": 1900}, "leaves": []}
+{"idx": 49, "stats": {"nodes": 40363, "gram": 21294}, "leaves": []}
+{"idx": 53, "stats": {"nodes": 20779, "gram": 10790}, "leaves": []}
+{"idx": 55, "stats": {"nodes": 867, "gram": 505, "leaf": 1}, "leaves": [{"circles": [[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "steps": {"1": [1], "2": [2], "3": [3], "4": [6], "5": [7], "6": [8]}}]}
+{"idx": 56, "stats": {"nodes": 4267, "gram": 2446}, "leaves": []}
+{"idx": 54, "stats": {"nodes": 24811, "gram": 12528}, "leaves": []}
+{"idx": 57, "stats": {"nodes": 11716, "gram": 6759, "gram-lift": 2}, "leaves": []}
+{"idx": 58, "stats": {"nodes": 42789, "gram": 23706}, "leaves": []}
+{"idx": 59, "stats": {"nodes": 42582, "gram": 22021}, "leaves": []}
+{"idx": 60, "stats": {"nodes": 19839, "gram": 11452}, "leaves": []}

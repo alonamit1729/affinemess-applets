@@ -1,0 +1,9 @@
+{"m": 14, "cycles": [13], "stats": {"nodes": 40096, "gram": 20072}, "circles": {}, "survivors": 0, "circle_leaf_sizes": [], "sec": 372}
+{"m": 15, "cycles": [13], "stats": {"nodes": 1, "gram": 1}, "circles": {}, "survivors": 0, "circle_leaf_sizes": [], "sec": 0}
+{"m": 15, "cycles": [13], "stats": {"nodes": 3, "gram": 2}, "circles": {}, "survivors": 0, "circle_leaf_sizes": [], "sec": 0}
+{"m": 15, "cycles": [13], "stats": {"nodes": 9, "gram": 5}, "circles": {}, "survivors": 0, "circle_leaf_sizes": [], "sec": 0}
+{"m": 15, "cycles": [13], "stats": {"nodes": 15, "gram": 8}, "circles": {}, "survivors": 0, "circle_leaf_sizes": [], "sec": 0}
+{"m": 15, "cycles": [13], "stats": {"nodes": 21, "gram": 11}, "circles": {}, "survivors": 0, "circle_leaf_sizes": [], "sec": 0}
+{"m": 15, "cycles": [13], "stats": {"nodes": 37, "gram": 19}, "circles": {}, "survivors": 0, "circle_leaf_sizes": [], "sec": 0}
+{"m": 15, "cycles": [13], "stats": {"nodes": 73, "gram": 37}, "circles": {}, "survivors": 0, "circle_leaf_sizes": [], "sec": 1}
+{"m": 15, "cycles": [15], "stats": {"nodes": 8467, "circle>=8 at leaf": 7, "gram": 4227}, "circles": {"15": 7}, "survivors": 0, "circle_leaf_sizes": [15], "sec": 104}
