@@ -203,7 +203,7 @@ pattern is \emph{realisable} if it is the pattern of some planar point set. Ever
 colouring induced on a subset of the vertices) of a realisable pattern is realisable.
 
 Equivalence is decided by a canonical form, computed by individualisation and refinement in the manner of
-nauty \cite{MP}: the canonical form of a colouring is the lexicographically smallest colour sequence over
+\texttt{nauty} \cite{MP}: the canonical form of a colouring is the lexicographically smallest colour sequence over
 the vertex orderings produced by a search tree whose branching does not depend on the given numbering.
 
 \subsection{Squared lengths and the Gram matrix}
@@ -332,7 +332,7 @@ pattern of a certificate. The whole run for $n=5,\dots,10$ takes about $13$ minu
 reproduces the first three rows of Table~\ref{tab:levels} exactly.
 
 The candidates had first been listed by a different program, which shares no code with
-\texttt{generate.py} and takes its canonical forms from nauty. At six points, where $98\%$ of the
+\texttt{generate.py} and takes its canonical forms from \texttt{nauty}. At six points, where $98\%$ of the
 certificates are, a third enumeration that tries every colouring of the five new pairs without any pruning
 gives the same $537{,}230$ candidates.
 
