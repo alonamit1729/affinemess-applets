@@ -459,14 +459,14 @@ $(h+1)$-gon with one vertex removed when $h\ge8$ is even.
 \end{theorem}
 
 \begin{lemma}\label{lem:hull}
-Let $X$ be a finite set with at most seven distances whose convex hull has $h\ge14$ vertices. Then $X$
-consists of these vertices, and it is a regular $15$-gon, a regular $14$-gon, or a regular $15$-gon with
-one vertex removed. In particular, if $|X|\ge15$ and $X$ is not a regular $15$-gon, then $\conv X$ has at most
-thirteen vertices and $m\le13$.
+Let $X$ be a finite set in the plane with at most seven distances, and let $h$ be the number of vertices
+of $\conv X$. If $h\ge14$, then $X$ consists of these vertices, and it is a regular $15$-gon, a regular
+$14$-gon, or a regular $15$-gon with one vertex removed. Consequently, if $|X|\ge15$ and $X$ is not a regular
+$15$-gon, then $h\le13$ and $m\le13$.
 \end{lemma}
 
 \begin{proof}
-Let $h$ be the number of vertices of $\conv X$. By Theorem~\ref{thm:altman}, $\lfloor h/2\rfloor\le7$, so
+By Theorem~\ref{thm:altman}, $\lfloor h/2\rfloor\le7$, so
 $h\le15$. Suppose $h\ge14$. The vertices determine at least seven distances, hence exactly seven, the
 distances of $X$. By Theorem~\ref{thm:altman} they form a regular $15$-gon, a regular $14$-gon, or a regular
 $15$-gon with one vertex $v_0$ removed. Scale so that the circumradius is $1$ and the centre is $0$.
