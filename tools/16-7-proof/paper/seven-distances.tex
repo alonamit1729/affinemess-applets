@@ -401,7 +401,16 @@ Up to similarity there are exactly $257$ sets of ten points in the plane with at
 $19$ with five distances and $238$ with six.
 \end{corollary}
 
-Different solutions can give similar point sets, because a solution is tied to a numbering of the points.
+The count drops from $282$ to $257$ because different solutions of a pattern can describe similar point
+sets. A solution is tied to the numbering of the points: it is normalised so that the pair $\{0,1\}$ has
+squared length $1$. Suppose a renumbering of the points preserves the pattern but moves the pair $\{0,1\}$
+into a different colour class. Applied to one realisation, it gives a second realisation of the same pattern,
+similar to the first, but scaled so that a different distance is the unit; this is a different solution.
+Conversely, if two different solutions give similar sets, the similarity induces such a renumbering. For
+example, one six-distance pattern has two solutions in $\Q(\sqrt5)$ whose squared lengths are, in both cases,
+proportional to $1,\ \phi^2,\ \phi^2+1,\ \phi^4,\ \phi^4+\phi^2,\ \phi^4+\phi^2+1$ with $\phi=(1+\sqrt5)/2$,
+assigned to the colours in two different ways. In all, $25$ of the $282$ solutions repeat the shape of
+another solution of the same pattern.
 Similarity is decided by comparing the sorted lists of ratios of squared lengths, identified as real
 algebraic numbers by their minimal polynomials and isolating intervals, together with the canonical form
 of the pattern in which every colour is named by the rank of its length.
