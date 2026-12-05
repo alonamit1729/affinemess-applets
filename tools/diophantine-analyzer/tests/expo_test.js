@@ -45,4 +45,10 @@ for (const s of ['2^n - 7 = x^2', '3^x + 4^y = 5^z', 'x^a - y^b = 1', '2^x - 3^y
 // search
 { const r = E.xSearch(X('3^x + 4^y = 5^z'), { timeMs: 500 }); ok(r.solutions.some(v => v.join() === '2,2,2'), 'search finds 3^2 + 4^2 = 5^2'); }
 { const r = E.xSearch(X('n*2^n = 64'), { timeMs: 300 }); ok(set(r.solutions) === '4', 'n 2^n = 64'); }
+// regressions (Dot, 2026-12-05): exact exponent coefficients; gcd = 1 applies to exponential equations
+{ const x = X('(-1)^(9007199254740993*n) + 2^n = 1'); const b = brute(x, 30, 0); const s = E.xSearch(x, { timeMs: 300 });
+  ok(!E.xLocal(x).obstruction && set(s.solutions) === '1' && set(b) === '1', 'odd huge coefficient keeps its parity: only n = 1'); }
+{ const p = E.buildProblem(['2^(9007199254740993*n) = 1']); ok(!p.ok && p.scope, 'huge coefficient on a real base: scope message'); }
+{ const x = X('2^x + 3^y = 13', { primitive: true }); const r = E.xPillai(x); ok(r.done && r.sols.length === 0, '2^x + 3^y = 13 with gcd = 1: none, got ' + JSON.stringify(r.sols));
+  ok(!E.xVerify(x, ['2', '2']).ok, 'xVerify rejects gcd 2'); }
 console.log(fails ? fails + ' FAILURES' : 'ALL OK');

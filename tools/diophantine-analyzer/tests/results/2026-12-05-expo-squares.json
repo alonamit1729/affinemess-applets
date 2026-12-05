@@ -1,5 +1,5 @@
 {
- "when": "2026-12-05 22:08",
+ "when": "2026-12-05 22:32",
  "sec": 5,
  "rows": [
   {
@@ -292,7 +292,7 @@
    "why": "",
    "verdict": "No solutions.",
    "n": 0,
-   "sec": 5.1
+   "sec": 5.5
   },
   {
    "r": 3,
@@ -730,7 +730,7 @@
    "cons": [],
    "res": "MISS",
    "why": "none found",
-   "verdict": "No solutions found (search reached height 3456127).",
+   "verdict": "No solutions found (search reached height 4072959).",
    "n": 0,
    "sec": 5.5
   },
@@ -754,7 +754,7 @@
    "why": "2 found, not proven complete",
    "verdict": "2 solutions (1 up to the signs of x and y) found; completeness not established.",
    "n": 2,
-   "sec": 5.5
+   "sec": 5.1
   },
   {
    "r": 7,
@@ -776,7 +776,7 @@
    "why": "",
    "verdict": "No solutions.",
    "n": 0,
-   "sec": 5.1
+   "sec": 5.5
   },
   {
    "r": 7,
@@ -787,7 +787,7 @@
    ],
    "res": "MISS",
    "why": "not proven",
-   "verdict": "No solutions found (search reached height 192).",
+   "verdict": "No solutions found (search reached height 194).",
    "n": 0,
    "sec": 5.5
   },
@@ -887,7 +887,7 @@
    "why": "",
    "verdict": "Infinitely many nontrivial solutions are known; 2 are listed below.",
    "n": 2,
-   "sec": 1.0
+   "sec": 1.4
   },
   {
    "r": 9,
@@ -959,7 +959,7 @@
    "why": "1 found",
    "verdict": "1 nontrivial primitive solution, up to order and swapping sides found; completeness not es",
    "n": 1,
-   "sec": 1.0
+   "sec": 1.4
   },
   {
    "r": 10,
@@ -972,7 +972,7 @@
    "why": "",
    "verdict": "Infinitely many nontrivial solutions are known; 8 are listed below.",
    "n": 8,
-   "sec": 1.8
+   "sec": 2.2
   },
   {
    "r": 10,
@@ -1009,7 +1009,7 @@
    "why": "",
    "verdict": "Infinitely many positive solutions. The smallest has 81 digits; it comes from 9P on the el",
    "n": 6,
-   "sec": 0.6
+   "sec": 1.1
   },
   {
    "r": 10,
@@ -1022,7 +1022,7 @@
    "why": "not proven",
    "verdict": "No solutions with x and y both nonzero; the rest are (0, t, \u00b1t\u00b2) and (t, 0, \u00b1t\u00b2).",
    "n": 0,
-   "sec": 5.1
+   "sec": 5.5
   },
   {
    "r": 11,
@@ -1139,11 +1139,59 @@
    "verdict": "Complete: 8,000,032 solutions (21018 up to signs and order); one of each is listed.",
    "n": 21018,
    "sec": 1.7
+  },
+  {
+   "r": 11,
+   "eq": "(-1)^(9007199254740993*n)+2^n=1",
+   "d": "Z",
+   "cons": [],
+   "res": "FOUND",
+   "why": "1 found, not proven complete",
+   "verdict": "1 solution found; completeness not established.",
+   "n": 1,
+   "sec": 0.6
+  },
+  {
+   "r": 11,
+   "eq": "2^x+3^y=13",
+   "d": "Z",
+   "cons": [
+    "primitive"
+   ],
+   "res": "SOLVED",
+   "why": "",
+   "verdict": "No solutions.",
+   "n": 0,
+   "sec": 0.6
+  },
+  {
+   "r": 4,
+   "eq": "(x^2+y^2+z^2-3)/(x-y)=0",
+   "d": "Z",
+   "cons": [
+    "positive"
+   ],
+   "res": "SOLVED",
+   "why": "",
+   "verdict": "No solutions satisfying the constraints.",
+   "n": 0,
+   "sec": 0.6
+  },
+  {
+   "r": 4,
+   "eq": "(x^2+y^2+z^2-3)/(x-y)=0",
+   "d": "Z",
+   "cons": [],
+   "res": "SOLVED",
+   "why": "",
+   "verdict": "Complete: 4 solutions (1 up to signs and order).",
+   "n": 4,
+   "sec": 0.6
   }
  ],
  "total": {
-  "SOLVED": 90,
-  "FOUND": 7,
+  "SOLVED": 93,
+  "FOUND": 8,
   "MISS": 3,
   "WRONG": 0
  },

@@ -1012,19 +1012,22 @@ function sumSquaresSolver(P, eq, C) {
   const signsOn = !(cons.positive || cons.nonneg);
   const keep = r.reps.filter(t => !((cons.positive || cons.nonzero) && t.some(x => x === 0n)) && !(cons.primitive && t.reduce((g, x) => DE.bgcd(g, x), 0n) !== 1n));
   const count = t => { const m = new Map(); t.forEach(x => m.set(x, (m.get(x) || 0) + 1)); let c = fact(k); for (const v of m.values()) c /= fact(v); return c * (signsOn ? 2n ** BigInt(t.filter(x => x !== 0n).length) : 1n); };
-  const total = keep.reduce((s, t) => s + count(t), 0n);
+  let total = keep.reduce((s, t) => s + count(t), 0n);
+  if (total > 3000n && P.exclusions.length) return; // too many to verify one by one against the excluded denominators
   const put = t => { const v = P.vars.map(() => '0'); used.forEach((i, j) => { v[i] = t[j].toString(); }); return v; };
   let sols = [];
   if (total <= 3000n) { const seen = new Set(); const perms = arr => arr.length <= 1 ? [arr] : arr.flatMap((x, i) => perms(arr.slice(0, i).concat(arr.slice(i + 1))).map(p => [x, ...p]));
     for (const t of keep) for (const p of perms(t)) for (let mask = 0; mask < (signsOn ? 1 << k : 1); mask++) { const q = p.map((x, j) => (mask >> j & 1) ? -x : x); if (q.some((x, j) => (mask >> j & 1) && x === 0n)) continue; const key = q.join(); if (seen.has(key)) continue; seen.add(key); const v = put(q); if (DE.verify(P, rationalTuple(v)).ok) sols.push(v); } }
   else sols = keep.map(put).filter(v => DE.verify(P, rationalTuple(v)).ok);
-  const r4 = k === 4 && signsOn && !cons.nonzero && !cons.primitive ? DE.jacobiR4(N) : null;
+  if (total <= 3000n) total = BigInt(sols.length); // every listed solution passed the verifier: constraints and excluded denominators
+  const orbits = total <= 3000n ? new Set(sols.map(v => used.map(i => BigInt(v[i].replace('-', ''))).sort((x, y) => (x < y ? 1 : x > y ? -1 : 0)).join())).size : keep.length;
+  const r4 = k === 4 && signsOn && !cons.nonzero && !cons.primitive && !P.exclusions.length ? DE.jacobiR4(N) : null;
   const jac = r4 != null ? (r4 === total ? ` Jacobi's four-square theorem gives the same count: $r_4(${N}) = 8\\sum_{d \\mid ${N},\\ 4 \\nmid d} d = ${r4}$.` : null) : '';
   if (jac === null) { console.warn('four squares: count disagrees with Jacobi', N, total, r4); return; }
   const how = `Every solution, up to signs and order, has $${V[0]} \\ge \\dots \\ge ${V[k - 1]} \\ge 0$ with $${V[0]}^2 \\ge ${N}/${k}$; for each choice of the larger coordinates, the last two squares come from factoring what remains in the Gaussian integers $\\mathbb{Z}[i]$ (Fermat–Euler).`;
   const big = total > 3000n;
   Object.assign(C, { final: true, verdict: total ? 'complete' : 'none', solutions: sols,
-    vtext: total ? `Complete: ${total.toLocaleString('en-US')} solution${total === 1n ? '' : 's'} (${keep.length} up to ${signsOn ? 'signs and ' : ''}order)${big ? '; one of each is listed' : ''}.` : 'No solutions satisfying the constraints.',
+    vtext: total ? `Complete: ${total.toLocaleString('en-US')} solution${total === 1n ? '' : 's'} (${orbits} up to ${signsOn ? 'signs and ' : ''}order)${big ? '; one of each is listed' : ''}.` : 'No solutions satisfying the constraints.',
     cert: (k === 4 ? `Lagrange: every $n \\ge 0$ is a sum of four squares. ` : `Gauss–Legendre: $${N}$ is not of the form $4^a(8b + 7)$, so it is a sum of three squares. `) + how + jac });
 }
 // a linear system over Q: Gauss-Jordan elimination with exact rationals. Every solution: the pivot unknowns in terms of
@@ -1656,7 +1659,7 @@ function expoCover(s) {
 function renderExpo() {
   const E = S.X, X = E.X, r = S.res, v = expoVerdict(), V = X.vars.map(DE.varTex);
   const evs = X.vars.filter((_, i) => X.ev[i]).map(DE.varTex), others = X.vars.filter((_, i) => !X.ev[i]).map(DE.varTex);
-  const cons = Object.entries(S.cons).filter(([k, on]) => on && k !== 'primitive').map(([k]) => CONS.find(c => c.k === k).l.toLowerCase());
+  const cons = Object.entries(S.cons).filter(([k, on]) => on).map(([k]) => CONS.find(c => c.k === k).l.toLowerCase());
   const same = squash(X.tex) === squash(X.src[0]) && !X.steps.length;
   $('#verdict').innerHTML = `<div class="verdict">
     <div class="am-label">Integer solutions · ${esc(evs.join(', '))} ≥ 0${cons.length ? ' · ' + esc(cons.join(', ')) : ''}</div>

@@ -915,6 +915,46 @@
    "r": 5,
    "truth": "finite",
    "src": "Jacobi: r4 = 8 sigma(n) = 8000032"
+  },
+  {
+   "eq": [
+    "(-1)^(9007199254740993*n)+2^n=1"
+   ],
+   "r": 11,
+   "truth": "finite",
+   "n": 1,
+   "src": "Dot 2026-12-05: odd exponent coefficient must stay exact"
+  },
+  {
+   "eq": [
+    "2^x+3^y=13"
+   ],
+   "cons": [
+    "primitive"
+   ],
+   "r": 11,
+   "truth": "none",
+   "src": "Dot 2026-12-05: (2,2) has gcd 2"
+  },
+  {
+   "eq": [
+    "(x^2+y^2+z^2-3)/(x-y)=0"
+   ],
+   "cons": [
+    "positive"
+   ],
+   "r": 4,
+   "truth": "none",
+   "src": "Dot 2026-12-05: denominator excludes (1,1,1)"
+  },
+  {
+   "eq": [
+    "(x^2+y^2+z^2-3)/(x-y)=0"
+   ],
+   "r": 4,
+   "truth": "finite",
+   "n": 4,
+   "src": "Dot 2026-12-05: count must respect the denominator"
   }
  ],
  "regimes": {

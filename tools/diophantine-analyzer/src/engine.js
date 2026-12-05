@@ -1368,7 +1368,7 @@ function xPow(n) {
     const vs = Object.keys(t.mono);
     if (vs.length !== 1 || t.mono[vs[0]] !== 1) throw new ScopeError('Exponents must be linear in the variables, such as n, 2n + 1 or m + n.');
     if (!rIsInt(t.c) || t.c.n < 0n) throw new ScopeError('Exponents with negative or fractional coefficients are outside the current scope.');
-    lin[vs[0]] = Number(t.c.n);
+    lin[vs[0]] = t.c.n; // BigInt: exact
   }
   if (base.size !== 1) throw new ScopeError(base.size ? 'The base of a variable power must be a number or a product of variables, such as 2^n, 6^n or x^n.' : '0 raised to a variable power is outside the current scope.');
   const { m: bm, c: bc } = [...base.values()][0];
@@ -1377,8 +1377,10 @@ function xPow(n) {
   const x = {}; const addx = (k, s) => { let v = (x[k] || 0) + s; if (k.startsWith('-1~')) v %= 2; if (v) x[k] = v; else delete x[k]; };
   let b = bc.n;
   for (const w in lin) {
-    const a = lin[w];
-    if (b < 0n && a % 2) addx('-1~' + w, 1);
+    const aB = lin[w];
+    if (b < 0n && aB % 2n === 1n) addx('-1~' + w, 1);
+    if ((babs(b) > 1n || Object.keys(bm.p).length) && aB > 100000n) throw new ScopeError('Exponent coefficients above 100000 are outside the current scope.');
+    const a = Number(aB);
     const ab = babs(b);
     if (ab > 1n) { const fa = factor(ab); if (!fa.complete) throw new ScopeError('The base ' + ab + ' could not be factored.'); for (const [q, e] of fa.f) addx(q + '~' + w, e * a); }
     for (const v in bm.p) addx(v + '~' + w, bm.p[v] * a);
@@ -1457,6 +1459,7 @@ function xVerify(X, vals) { // vals: BigInt[] or strings
   if (c.nonneg && v.some(q => q < 0n)) why.push('not all nonnegative');
   if (c.nonzero && v.some(q => q === 0n)) why.push('some variable is 0');
   if (c.distinct && new Set(v.map(String)).size !== v.length) why.push('values are not distinct');
+  if (c.primitive && v.reduce((g, q) => bgcd(g, q), 0n) !== 1n) why.push('gcd is not 1');
   if (why.length) return { ok: false, why };
   try { const s = xVal(X, v); if (s !== 0n) why.push('the equation is off by ' + s); } catch (e) { why.push(e.message); }
   return { ok: !why.length, why };

@@ -274,3 +274,7 @@ an API key behind a small server.
   coordinate first, the last two from Z[i] via Cornacchia, `twoSquaresAll`), count checked against Jacobi's r4 for k = 4. Constraints
   positive, ≥ 0, ≠ 0, gcd = 1 are applied to the representatives; "distinct" falls back. More than 3000 solutions: one per orbit is listed.
   tests/squares_test.js (r3, r4 vs brute force to 400).
+- Pre-merge fixes (Dot, 2026-12-05): exponent coefficients stay BigInt (only the parity matters for a −1 base; other bases refuse
+  coefficients above 10^5 rather than round); `xVerify` applies gcd = 1; the squares count is the number of solutions the verifier
+  accepts (constraints and excluded denominators), and with excluded denominators and more than 3000 solutions the solver steps aside.
+  Rule: every count or certificate goes through the same verifier as the listed solutions.
